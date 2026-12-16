@@ -19,11 +19,11 @@ class tekopora_monto_total(Variable):
         # Simplified: Calculating per family components
         # Note: OpenFisca usually aggregates from person to family
 
-        bono_salud = familia.members("tekopora_bono_salud_individual", period).sum(
-            familia
+        bono_salud = familia.sum(
+            familia.members("tekopora_bono_salud_individual", period)
         )
-        bono_educ = familia.members("tekopora_bono_educacion_individual", period).sum(
-            familia
+        bono_educ = familia.sum(
+            familia.members("tekopora_bono_educacion_individual", period)
         )
 
         total = monto_base + bono_salud + bono_educ
@@ -48,7 +48,7 @@ class tekopora_elegible(Variable):
         es_pobre_extremo = ingreso_per_capita < linea
         # Include logic for demographics (pregnant, disabled, kids, etc)
         # Simplified:
-        tiene_menores = familia.members("es_menor", period).any(familia)
+        tiene_menores = familia.any(familia.members("es_menor", period))
 
         return es_pobre_extremo & tiene_menores
 
@@ -100,12 +100,8 @@ class ingreso_familiar_per_capita(Variable):
     definition_period = MONTH
 
     def formula(familia, period, parameters):
-        ingreso_total = familia.members("salario_bruto", period).sum(
-            familia
+        ingreso_total = familia.sum(
+            familia.members("salario_bruto", period)
         )  # Simplified income
-        tamano = familia.members("ingreso_dividendos", period).count(
-            familia
-        )  # Just need count
-        # Hack to get size: use any variable count
-        tamano = familia.nb_persons(period)
+        tamano = familia.nb_persons()
         return ingreso_total / tamano
