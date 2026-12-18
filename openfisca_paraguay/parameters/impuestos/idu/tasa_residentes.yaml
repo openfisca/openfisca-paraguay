@@ -1,0 +1,13 @@
+description: Tasa del Impuesto a los Dividendos y a las Utilidades (IDU) para beneficiarios residentes
+values:
+  2020-01-01:
+    value: 0.08
+metadata:
+  unit: /1
+  reference:
+    2020-01-01:
+      title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario Nacional, art. 43
+      href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+  documentation: |
+    Art. 43: 8 % when the beneficiary is resident, 15 % when not. For a resident individual the IDU is a
+    single and final payment (art. 41). Cooperatives, mutuals and maquila companies are outside the IDU (art. 40).

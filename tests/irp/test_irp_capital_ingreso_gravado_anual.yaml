@@ -1,4 +1,4 @@
-- name: irp_capital_ingreso_gravado sums the 12 monthly ingreso_dividendos, ingreso_alquileres and ingreso_intereses
+- name: irp_capital_ingreso_gravado sums 12 months; IDU dividends excluded (arts. 40-43), rents at 50 % (art. 59)
   period: '2024'
   absolute_error_margin: 0.5
   input:
@@ -52,4 +52,6 @@
         jefes:
         - p1
   output:
-    irp_capital_ingreso_gravado: 36000  # calculée après correction : à vérifier
+    # 12,000 of interest + 50 % of 12,000 of rent; the 12,000 of dividends go to the IDU.
+    irp_capital_ingreso_gravado: 18000
+    idu_dividendos_monto: 960

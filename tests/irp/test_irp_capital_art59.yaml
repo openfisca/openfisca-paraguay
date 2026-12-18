@@ -1,0 +1,58 @@
+- name: Rents - the documented net base is taken when lower than 50 % (Ley 6380/2019, art. 59)
+  period: '2024'
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      p1:
+        ingreso_alquileres:
+          2024-06: 100_000_000
+        gastos_alquileres_documentados:
+          2024-06: 60_000_000
+    familias:
+      g1:
+        jefes: [p1]
+    hogares:
+      g1:
+        jefes: [p1]
+  output:
+    irp_capital_alquileres_renta_neta: 40_000_000
+    irp_capital_monto: 3_200_000
+
+- name: Rents - without documented costs, the presumed base is 50 % of the rent (art. 59)
+  period: '2024'
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      p1:
+        ingreso_alquileres:
+          2024-06: 100_000_000
+    familias:
+      g1:
+        jefes: [p1]
+    hogares:
+      g1:
+        jefes: [p1]
+  output:
+    irp_capital_alquileres_renta_neta: 50_000_000
+    irp_capital_monto: 4_000_000
+
+- name: Dividends - company dividends pay the IDU at 8 %, profits of a cooperative pay the IRP-RGC at 8 % (arts. 40-43, 57, 60)
+  period: '2024'
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      p1:
+        ingreso_dividendos:
+          2024-03: 10_000_000
+        ingreso_dividendos_no_idu:
+          2024-03: 5_000_000
+    familias:
+      g1:
+        jefes: [p1]
+    hogares:
+      g1:
+        jefes: [p1]
+  output:
+    idu_dividendos_monto: 800_000
+    irp_capital_ingreso_gravado: 5_000_000
+    irp_capital_monto: 400_000
