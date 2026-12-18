@@ -1,0 +1,13 @@
+description: Renta neta presunta de los alquileres de inmuebles (fracción del alquiler cobrado)
+values:
+  2020-01-01:
+    value: 0.5
+metadata:
+  unit: /1
+  reference:
+    2020-01-01:
+      title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario Nacional, art. 59
+      href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+  documentation: |
+    Art. 59: on rents, the taxpayer chooses between 50 % of the rent received and the rent net of documented
+    property tax, maintenance and management costs. The model takes the lower of the two bases.

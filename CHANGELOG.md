@@ -1,5 +1,16 @@
 # Changelog
 
+### 0.4.0
+
+* Tax and benefit system evolution.
+* Periods concerned: since 2020-01-01.
+* Areas concerned: `variables/impuestos/irp/irp_capital.py`, `variables/impuestos/idu.py`, `variables/ingresos/capital`, `parameters/impuestos`.
+* Details:
+  - Company dividends leave the IRP-RGC: they are taxed by the new `idu_dividendos_monto` (IDU, 8 % for a resident beneficiary, Ley 6380/2019, arts. 40-43; parameter `impuestos.idu.tasa_residentes`).
+  - New input `ingreso_dividendos_no_idu` (profits of simple partnerships, cooperatives and mutuals, art. 40 and Decreto 3184/2019, Anexo art. 2), taxed in full by the IRP-RGC.
+  - Rents: the IRP-RGC base is the lower of 50 % of the rent (parameter `impuestos.irp.rentas_capital.alquileres_renta_neta_presunta`) and the rent net of the new input `gastos_alquileres_documentados` (art. 59), in the new variable `irp_capital_alquileres_renta_neta`.
+  - Tests in `tests/irp/test_irp_capital_art59.yaml`; `irp_capital_ingreso_gravado` test updated.
+
 ### 0.3.1
 
 * Parameters (metadata only, no value change).
