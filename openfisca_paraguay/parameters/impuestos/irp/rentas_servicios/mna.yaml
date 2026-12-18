@@ -8,5 +8,8 @@ metadata:
   unit: currency
   reference:
     2020-01-01:
-      title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario Nacional
-      href: https://www.bacn.gov.py/leyes-paraguayas/9580/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+      title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario Nacional, arts. 62 y 69 (MNA)
+      href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+  documentation: |
+    Art. 62: the threshold applies to the taxed gross income ("ingresos brutos gravados") of the calendar year; art. 69, last paragraph: G. 80,000,000.
+    Start date 2020-01-01 (Decreto 2787/2019, art. 1 no. 4) not checked against the decree.

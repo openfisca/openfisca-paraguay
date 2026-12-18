@@ -1,5 +1,12 @@
 # Changelog
 
+### 0.3.1
+
+* Parameters (metadata only, no value change).
+* Details:
+  - Fix the BACN URL of Ley 6380/2019 in `rentas_servicios/mna.yaml` (`/9580/` → `/9332/`).
+  - Cite the articles: MNA = arts. 62 and 69, scale = art. 69, IRP-RGC rate = art. 60, IVA rates = art. 90; add references to `rentas_capital/tasa.yaml` and `iva/tasa_*.yaml`.
+
 ### 0.3.0
 
 * Tax and benefit system evolution (breaking: IRP-RSP base).
