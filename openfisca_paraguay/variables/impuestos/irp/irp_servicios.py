@@ -11,8 +11,8 @@ class irp_servicios_ingreso_bruto_anual(Variable):
 
     def formula(persona, period, parameters):
         # Sum of salary and independent income
-        salario = persona("salario_bruto", period)
-        independiente = persona("ingreso_laboral_independiente", period)
+        salario = persona("salario_bruto", period, options=[ADD])
+        independiente = persona("ingreso_laboral_independiente", period, options=[ADD])
         return salario + independiente
 
 
@@ -23,7 +23,7 @@ class irp_servicios_gastos_deducibles(Variable):
     definition_period = YEAR
 
     def formula(persona, period, parameters):
-        ips = persona("ips_aporte_empleado", period)
+        ips = persona("ips_aporte_empleado", period, options=[ADD])
         otros_gastos = persona("irp_servicios_otros_gastos_deducibles", period)
         return ips + otros_gastos
 

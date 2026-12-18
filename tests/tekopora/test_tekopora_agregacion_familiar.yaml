@@ -1,0 +1,56 @@
+- name: ingreso_familiar_per_capita divides the family wages by the number of members
+  period: 2025-03
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      madre:
+        salario_bruto: 600000
+        edad: 30
+      hijo:
+        salario_bruto: 0
+        edad: 4
+      hija:
+        salario_bruto: 0
+        edad: 10
+    familias:
+      f1:
+        jefes: [madre]
+        miembros: [hijo, hija]
+  output:
+    ingreso_familiar_per_capita: 200000
+
+- name: tekopora_monto_total sums the members' bonuses for an eligible family with children
+  period: 2025-03
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      madre:
+        salario_bruto: 600000
+        edad: 30
+      hijo:
+        salario_bruto: 0
+        edad: 4
+      hija:
+        salario_bruto: 0
+        edad: 10
+    familias:
+      f1:
+        jefes: [madre]
+        miembros: [hijo, hija]
+  output:
+    tekopora_elegible: true
+    tekopora_monto_total: 700000  # 450 000 base + 150 000 salud (hijo) + 100 000 educación (hija)
+
+- name: tekopora_elegible is false without minors
+  period: 2025-03
+  input:
+    personas:
+      p1:
+        salario_bruto: 0
+        edad: 40
+    familias:
+      f1:
+        jefes: [p1]
+  output:
+    tekopora_elegible: false
+    tekopora_monto_total: 0

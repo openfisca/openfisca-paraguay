@@ -1,0 +1,42 @@
+- name: irp_servicios_ingreso_bruto_anual sums the 12 monthly salario_bruto and ingreso_laboral_independiente
+  period: '2024'
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      p1:
+        salario_bruto:
+          2024-01: 1000
+          2024-02: 1000
+          2024-03: 1000
+          2024-04: 1000
+          2024-05: 1000
+          2024-06: 1000
+          2024-07: 1000
+          2024-08: 1000
+          2024-09: 1000
+          2024-10: 1000
+          2024-11: 1000
+          2024-12: 1000
+        ingreso_laboral_independiente:
+          2024-01: 1000
+          2024-02: 1000
+          2024-03: 1000
+          2024-04: 1000
+          2024-05: 1000
+          2024-06: 1000
+          2024-07: 1000
+          2024-08: 1000
+          2024-09: 1000
+          2024-10: 1000
+          2024-11: 1000
+          2024-12: 1000
+    familias:
+      g1:
+        jefes:
+        - p1
+    hogares:
+      g1:
+        jefes:
+        - p1
+  output:
+    irp_servicios_ingreso_bruto_anual: 24000  # calculée après correction : à vérifier

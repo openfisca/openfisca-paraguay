@@ -1,0 +1,55 @@
+- name: irp_capital_ingreso_gravado sums the 12 monthly ingreso_dividendos, ingreso_alquileres and ingreso_intereses
+  period: '2024'
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      p1:
+        ingreso_dividendos:
+          2024-01: 1000
+          2024-02: 1000
+          2024-03: 1000
+          2024-04: 1000
+          2024-05: 1000
+          2024-06: 1000
+          2024-07: 1000
+          2024-08: 1000
+          2024-09: 1000
+          2024-10: 1000
+          2024-11: 1000
+          2024-12: 1000
+        ingreso_alquileres:
+          2024-01: 1000
+          2024-02: 1000
+          2024-03: 1000
+          2024-04: 1000
+          2024-05: 1000
+          2024-06: 1000
+          2024-07: 1000
+          2024-08: 1000
+          2024-09: 1000
+          2024-10: 1000
+          2024-11: 1000
+          2024-12: 1000
+        ingreso_intereses:
+          2024-01: 1000
+          2024-02: 1000
+          2024-03: 1000
+          2024-04: 1000
+          2024-05: 1000
+          2024-06: 1000
+          2024-07: 1000
+          2024-08: 1000
+          2024-09: 1000
+          2024-10: 1000
+          2024-11: 1000
+          2024-12: 1000
+    familias:
+      g1:
+        jefes:
+        - p1
+    hogares:
+      g1:
+        jefes:
+        - p1
+  output:
+    irp_capital_ingreso_gravado: 36000  # calculée après correction : à vérifier

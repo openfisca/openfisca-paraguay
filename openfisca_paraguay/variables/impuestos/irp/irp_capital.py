@@ -10,9 +10,9 @@ class irp_capital_ingreso_gravado(Variable):
     definition_period = YEAR
 
     def formula(persona, period, parameters):
-        divid = persona("ingreso_dividendos", period)
-        alq = persona("ingreso_alquileres", period)
-        intereses = persona("ingreso_intereses", period)
+        divid = persona("ingreso_dividendos", period, options=[ADD])
+        alq = persona("ingreso_alquileres", period, options=[ADD])
+        intereses = persona("ingreso_intereses", period, options=[ADD])
         # Note: Some interests are exempt, but assuming taxable for now
         return divid + alq + intereses
 

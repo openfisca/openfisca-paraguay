@@ -1,5 +1,15 @@
 # Changelog
 
+### 0.2.2 [#5](https://github.com/openfisca/openfisca-paraguay/pull/5)
+
+* Tax and benefit system evolution.
+* Periods concerned: all.
+* Areas concerned: `variables/impuestos/irp`, `variables/beneficios/tekopora`.
+* Details:
+  - Fix the annual IRP bases, which read monthly variables over a yearly period: `irp_servicios_ingreso_bruto_anual` (`salario_bruto`, `ingreso_laboral_independiente`), `irp_servicios_gastos_deducibles` (`ips_aporte_empleado`) and `irp_capital_ingreso_gravado` (`ingreso_dividendos`, `ingreso_alquileres`, `ingreso_intereses`) now sum the 12 months with `options=[ADD]`. Before, the calculation raised a period error.
+  - Add tests in `tests/irp/`.
+  - Fix the family aggregations in Tekoporã: `ingreso_familiar_per_capita`, `tekopora_elegible` and `tekopora_monto_total` called `.sum(familia)` / `.any(familia)` on the members' array instead of `familia.sum(...)` / `familia.any(...)`, and `familia.nb_persons(period)` passed the period as a role. Before, the calculation raised `TypeError: 'GroupPopulation' object cannot be interpreted as an integer`. Add tests in `tests/tekopora/`.
+
 ## 0.2.1
 
 * **Parameters**:
