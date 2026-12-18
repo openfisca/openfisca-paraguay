@@ -1,5 +1,11 @@
 # Changelog
 
+### 0.2.3 [#6](https://github.com/openfisca/openfisca-paraguay/pull/6)
+
+* Technical improvement.
+* Details:
+  - Ignore ruff rule `CPY001` (missing copyright notice): no file of the repository carries a copyright header, so `make lint` (`lint-files` job) failed on every pull request.
+
 ### 0.2.2 [#5](https://github.com/openfisca/openfisca-paraguay/pull/5)
 
 * Tax and benefit system evolution.
