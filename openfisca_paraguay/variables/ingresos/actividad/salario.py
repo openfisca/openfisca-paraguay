@@ -14,16 +14,9 @@ class salario_imponible_ips(Variable):
     value_type = float
     entity = Persona
     label = "Salario base para el cálculo de aportes al IPS"
+    reference = "Ley N° 98/1992, art. 2 (art. 17 a) y b) del Decreto-Ley N° 1860/1950)"
     definition_period = MONTH
 
     def formula(persona, period, parameters):
-        salario = persona("salario_bruto", period)
-
-        # Calculate cap
-        salario_minimo = parameters(period).laboral.salario_minimo.mensual
-        tope_cantidad = parameters(
-            period
-        ).seguridad_social.ips.tope_imponible_cantidad_salarios_minimos
-        tope_valor = salario_minimo * tope_cantidad
-
-        return min_(salario, tope_valor)
+        # The contribution is assessed on the wage paid; no text read sets a ceiling on the base.
+        return persona("salario_bruto", period)
