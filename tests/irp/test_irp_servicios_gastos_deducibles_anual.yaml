@@ -1,4 +1,4 @@
-- name: irp_servicios_gastos_deducibles sums the 12 monthly ips_aporte_empleado
+- name: irp_servicios_gastos_deducibles n'inclut plus l'aporte IPS du trabajador (art. 63 al. 2, art. 64 num. 5)
   period: '2024'
   absolute_error_margin: 0.5
   input:
@@ -6,17 +6,8 @@
       p1:
         ips_aporte_empleado:
           2024-01: 1000
-          2024-02: 1000
-          2024-03: 1000
-          2024-04: 1000
-          2024-05: 1000
-          2024-06: 1000
-          2024-07: 1000
-          2024-08: 1000
-          2024-09: 1000
-          2024-10: 1000
-          2024-11: 1000
-          2024-12: 1000
+        irp_servicios_otros_gastos_deducibles:
+          2024: 5000
     familias:
       g1:
         jefes:
@@ -26,4 +17,4 @@
         jefes:
         - p1
   output:
-    irp_servicios_gastos_deducibles: 12000  # calculée après correction : à vérifier
+    irp_servicios_gastos_deducibles: 5000

@@ -1,0 +1,136 @@
+- name: "Salaire 8 000 000/mois, dépenses 40 M, renta bruta 87,36 M, IRP 3 788 800 (exemple MICROPAR ; Ley 6380 art. 63, 69)"
+  period: '2024'
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      p1:
+        salario_bruto:
+          2024-01: 8000000
+          2024-02: 8000000
+          2024-03: 8000000
+          2024-04: 8000000
+          2024-05: 8000000
+          2024-06: 8000000
+          2024-07: 8000000
+          2024-08: 8000000
+          2024-09: 8000000
+          2024-10: 8000000
+          2024-11: 8000000
+          2024-12: 8000000
+        salario_imponible_ips:
+          2024-01: 8000000
+          2024-02: 8000000
+          2024-03: 8000000
+          2024-04: 8000000
+          2024-05: 8000000
+          2024-06: 8000000
+          2024-07: 8000000
+          2024-08: 8000000
+          2024-09: 8000000
+          2024-10: 8000000
+          2024-11: 8000000
+          2024-12: 8000000
+        irp_servicios_otros_gastos_deducibles:
+          2024: 40000000
+    familias:
+      g1:
+        jefes:
+        - p1
+    hogares:
+      g1:
+        jefes:
+        - p1
+  output:
+    irp_servicios_ingreso_bruto_anual: 87360000
+    irp_servicios_base_imponible: 47360000
+    irp_servicios_monto: 3788800
+
+- name: "Salaire 7 500 000/mois, brut 90 M, renta bruta 81,9 M > 80 M (art. 62), imposable"
+  period: '2024'
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      p1:
+        salario_bruto:
+          2024-01: 7500000
+          2024-02: 7500000
+          2024-03: 7500000
+          2024-04: 7500000
+          2024-05: 7500000
+          2024-06: 7500000
+          2024-07: 7500000
+          2024-08: 7500000
+          2024-09: 7500000
+          2024-10: 7500000
+          2024-11: 7500000
+          2024-12: 7500000
+        salario_imponible_ips:
+          2024-01: 7500000
+          2024-02: 7500000
+          2024-03: 7500000
+          2024-04: 7500000
+          2024-05: 7500000
+          2024-06: 7500000
+          2024-07: 7500000
+          2024-08: 7500000
+          2024-09: 7500000
+          2024-10: 7500000
+          2024-11: 7500000
+          2024-12: 7500000
+    familias:
+      g1:
+        jefes:
+        - p1
+    hogares:
+      g1:
+        jefes:
+        - p1
+  output:
+    irp_servicios_ingreso_bruto_anual: 81900000
+    irp_servicios_base_imponible: 81900000
+    irp_servicios_monto: 6871000
+
+- name: "Salaire 7 000 000/mois, brut 84 M, renta bruta 76,44 M < 80 M (art. 62), IRP nul"
+  period: '2024'
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      p1:
+        salario_bruto:
+          2024-01: 7000000
+          2024-02: 7000000
+          2024-03: 7000000
+          2024-04: 7000000
+          2024-05: 7000000
+          2024-06: 7000000
+          2024-07: 7000000
+          2024-08: 7000000
+          2024-09: 7000000
+          2024-10: 7000000
+          2024-11: 7000000
+          2024-12: 7000000
+        salario_imponible_ips:
+          2024-01: 7000000
+          2024-02: 7000000
+          2024-03: 7000000
+          2024-04: 7000000
+          2024-05: 7000000
+          2024-06: 7000000
+          2024-07: 7000000
+          2024-08: 7000000
+          2024-09: 7000000
+          2024-10: 7000000
+          2024-11: 7000000
+          2024-12: 7000000
+    familias:
+      g1:
+        jefes:
+        - p1
+    hogares:
+      g1:
+        jefes:
+        - p1
+  output:
+    irp_servicios_ingreso_bruto_anual: 76440000
+    irp_servicios_base_imponible: 0
+    irp_servicios_monto: 0

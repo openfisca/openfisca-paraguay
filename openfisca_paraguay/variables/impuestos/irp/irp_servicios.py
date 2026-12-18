@@ -6,14 +6,17 @@ from openfisca_paraguay.entities import Persona
 class irp_servicios_ingreso_bruto_anual(Variable):
     value_type = float
     entity = Persona
-    label = "Ingreso Bruto Anual gravado por IRP-RSP"
+    label = "Renta bruta anual IRP-RSP (ingresos brutos menos aportes del trabajador al IPS)"
     definition_period = YEAR
 
     def formula(persona, period, parameters):
-        # Sum of salary and independent income
+        # Renta bruta (Ley 6380/2019, art. 63 al. 2): les aportes del trabajador
+        # au régimen de jubilaciones / seguridad social sont exclus de la renta bruta.
+        # Le seuil MNA (art. 62) se teste sur cette renta bruta.
         salario = persona("salario_bruto", period, options=[ADD])
         independiente = persona("ingreso_laboral_independiente", period, options=[ADD])
-        return salario + independiente
+        ips = persona("ips_aporte_empleado", period, options=[ADD])
+        return salario + independiente - ips
 
 
 class irp_servicios_gastos_deducibles(Variable):
@@ -23,9 +26,9 @@ class irp_servicios_gastos_deducibles(Variable):
     definition_period = YEAR
 
     def formula(persona, period, parameters):
-        ips = persona("ips_aporte_empleado", period, options=[ADD])
-        otros_gastos = persona("irp_servicios_otros_gastos_deducibles", period)
-        return ips + otros_gastos
+        # Art. 64 num. 5 ne vise que l'aporte patronal (non codé : pas dans le
+        # revenu du salarié) ; l'aporte du trabajador est exclu en amont (art. 63).
+        return persona("irp_servicios_otros_gastos_deducibles", period)
 
 
 class irp_servicios_otros_gastos_deducibles(Variable):

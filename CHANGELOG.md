@@ -1,5 +1,15 @@
 # Changelog
 
+### 0.3.0
+
+* Tax and benefit system evolution (breaking: IRP-RSP base).
+* Periods concerned: all.
+* Areas concerned: `variables/impuestos/irp/irp_servicios.py`.
+* Details:
+  - `irp_servicios_ingreso_bruto_anual` is now the *renta bruta*: the employee's IPS contribution (`ips_aporte_empleado`) is excluded from it (Ley 6380/2019, art. 63 al. 2). The MNA threshold of art. 62 (G. 80 000 000) is therefore tested on gross income net of IPS.
+  - `irp_servicios_gastos_deducibles` no longer includes `ips_aporte_empleado`: art. 64 num. 5 only covers the employer contribution (not coded, it is not in the employee's income) and independent workers' contributions to a private scheme.
+  - Tests: G. 8 000 000/month with G. 40 M of expenses gives IRP G. 3 788 800; G. 7 500 000/month (renta bruta 81.9 M) is liable; G. 7 000 000/month (renta bruta 76.44 M) is not.
+
 ### 0.2.4
 
 * Tax and benefit system evolution.
