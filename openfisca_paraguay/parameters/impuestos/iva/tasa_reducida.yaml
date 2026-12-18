@@ -2,3 +2,11 @@ description: Tasa reducida del IVA (canasta básica, medicamentos, alquiler vivi
 values:
   2020-01-01:
     value: 0.05
+metadata:
+  unit: /1
+  reference:
+    2020-01-01:
+      title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario Nacional, art. 90 inc. a) a f) (tasa reducida 5 %)
+      href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+  documentation: |
+    Art. 90 a) to f): 5 % (rental of housing, sale of real estate, canasta familiar, agricultural and livestock products, medicines). Start date 2020-01-01 (Decreto 3107/2019, art. 4) not checked against the decree.

@@ -2,3 +2,11 @@ description: Tasa general del IVA
 values:
   2020-01-01:
     value: 0.10
+metadata:
+  unit: /1
+  reference:
+    2020-01-01:
+      title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario Nacional, art. 90 inc. g) (tasa general 10 %)
+      href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+  documentation: |
+    Art. 90 g): 10 % "para todos los demás casos". Start date 2020-01-01 (Decreto 3107/2019, art. 4) not checked against the decree.

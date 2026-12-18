@@ -2,3 +2,11 @@ description: Tasa única para Rentas y Ganancias de Capital
 values:
   2020-01-01:
     value: 0.08
+metadata:
+  unit: /1
+  reference:
+    2020-01-01:
+      title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario Nacional, art. 60 (tasa IRP-RGC)
+      href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+  documentation: |
+    8 % rate of the IRP on capital income and gains (IRP-RGC), art. 60. Start date 2020-01-01 not checked against the implementing decree.
