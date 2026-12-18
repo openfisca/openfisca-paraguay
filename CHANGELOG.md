@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.5.0
+
+* Tax and benefit system evolution (breaking: parameter removed).
+* Periods concerned: all.
+* Areas concerned: `variables/ingresos/actividad/salario.py`, `parameters/seguridad_social/ips`.
+* Details:
+  - `salario_imponible_ips` is the gross wage, without a ceiling. The contribution is assessed on the wage paid (Ley 98/1992, art. 2, art. 17 a) and b)); no text read sets a ceiling of 12 minimum wages, and the parameter carried no reference.
+  - Remove `seguridad_social.ips.tope_imponible_cantidad_salarios_minimos`. The formula also no longer depends on `laboral.salario_minimo.mensual`.
+
 ### 0.4.0
 
 * Tax and benefit system evolution.
