@@ -10,8 +10,8 @@ class irp_servicios_ingreso_bruto_anual(Variable):
     definition_period = YEAR
 
     def formula(persona, period, parameters):
-        # Renta bruta (Ley 6380/2019, art. 63 al. 2): les aportes del trabajador
-        # au régimen de jubilaciones / seguridad social sont exclus de la renta bruta.
+        # Renta bruta (Ley 6380/2019, art. 63 al. 2): the worker's contributions to the
+        # pension / social security scheme are excluded from the renta bruta.
         # Le seuil MNA (art. 62) se teste sur cette renta bruta.
         salario = persona("salario_bruto", period, options=[ADD])
         independiente = persona("ingreso_laboral_independiente", period, options=[ADD])
@@ -26,8 +26,8 @@ class irp_servicios_gastos_deducibles(Variable):
     definition_period = YEAR
 
     def formula(persona, period, parameters):
-        # Art. 64 num. 5 ne vise que l'aporte patronal (non codé : pas dans le
-        # revenu du salarié) ; l'aporte du trabajador est exclu en amont (art. 63).
+        # Art. 64 num. 5 only covers the employer contribution (not modelled: it is not
+        # in the employee's income); the worker's contribution is excluded upstream (art. 63).
         return persona("irp_servicios_otros_gastos_deducibles", period)
 
 

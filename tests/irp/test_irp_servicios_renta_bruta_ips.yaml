@@ -1,4 +1,4 @@
-- name: "Salaire 8 000 000/mois, dépenses 40 M, renta bruta 87,36 M, IRP 3 788 800 (exemple MICROPAR ; Ley 6380 art. 63, 69)"
+- name: "Salary 8,000,000/month, expenses 40 M, renta bruta 87.36 M, IRP 3,788,800 (MICROPAR example; Ley 6380 arts. 63, 69)"
   period: '2024'
   absolute_error_margin: 0.5
   input:
@@ -45,7 +45,7 @@
     irp_servicios_base_imponible: 47360000
     irp_servicios_monto: 3788800
 
-- name: "Salaire 7 500 000/mois, brut 90 M, renta bruta 81,9 M > 80 M (art. 62), imposable"
+- name: "Salary 7,500,000/month, gross 90 M, renta bruta 81.9 M > 80 M (art. 62), liable"
   period: '2024'
   absolute_error_margin: 0.5
   input:
@@ -90,7 +90,7 @@
     irp_servicios_base_imponible: 81900000
     irp_servicios_monto: 6871000
 
-- name: "Salaire 7 000 000/mois, brut 84 M, renta bruta 76,44 M < 80 M (art. 62), IRP nul"
+- name: "Salary 7,000,000/month, gross 84 M, renta bruta 76.44 M < 80 M (art. 62), no IRP"
   period: '2024'
   absolute_error_margin: 0.5
   input:
