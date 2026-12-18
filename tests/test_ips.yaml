@@ -13,3 +13,19 @@
     salario_bruto: 40_000_000
   output:
     salario_imponible_ips: 33_579_708
+
+- name: Aporte obrero IPS 9 % y patronal 16,5 % en 2025 (Ley 98/1992 art. 2; Ley 7446/2024 no cambia las tasas)
+  period: 2025-03
+  absolute_error_margin: 1
+  input:
+    salario_bruto: 3_000_000
+  output:
+    ips_aporte_empleado: 270_000
+    ips_aporte_empleador: 495_000
+
+- name: Aporte obrero IPS 9 % en 2026
+  period: 2026-03
+  input:
+    salario_bruto: 3_000_000
+  output:
+    ips_aporte_empleado: 270_000

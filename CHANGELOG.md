@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.2.4
+
+* Tax and benefit system evolution.
+* Periods concerned: since 2025-01-01.
+* Areas concerned: `parameters/seguridad_social/ips`.
+* Details:
+  - `seguridad_social.ips.tasa_empleado_general`: 9 % unchanged in 2025 (the 9.5 % step is removed). Source: Ley N° 98/1992, art. 2 (art. 17 a) of Decreto-Ley N° 1860/1950). Ley N° 7446/2024 does not change the employee contribution.
+  - `seguridad_social.ips.tasa_empleador_general`: 16.5 % unchanged in 2025 (the 17 % step is removed): 14 % (Ley 98/1992) plus the additional 2.5 %, which Ley N° 7446/2024 reallocates to the IPS without changing the total rate.
+
 ### 0.2.3 [#6](https://github.com/openfisca/openfisca-paraguay/pull/6)
 
 * Technical improvement.
