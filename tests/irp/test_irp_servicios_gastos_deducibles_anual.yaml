@@ -1,4 +1,4 @@
-- name: irp_servicios_gastos_deducibles n'inclut plus l'aporte IPS du trabajador (art. 63 al. 2, art. 64 num. 5)
+- name: irp_servicios_gastos_deducibles no longer includes the worker's IPS contribution (art. 63 al. 2, art. 64 num. 5)
   period: '2024'
   absolute_error_margin: 0.5
   input:

@@ -1,5 +1,11 @@
 # Changelog
 
+### 0.5.1
+
+* Technical improvement.
+* Details:
+  - Code comments and test names of the IRP-RSP renta bruta change (0.3.0) translated into English.
+
 ### 0.5.0
 
 * Tax and benefit system evolution (breaking: parameter removed).
