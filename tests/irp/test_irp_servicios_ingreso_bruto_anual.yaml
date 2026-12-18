@@ -1,4 +1,4 @@
-- name: irp_servicios_ingreso_bruto_anual sums the 12 monthly salario_bruto and ingreso_laboral_independiente
+- name: irp_servicios_ingreso_bruto_anual = 12 months of salario_bruto + ingreso_laboral_independiente - ips_aporte_empleado (art. 63)
   period: '2024'
   absolute_error_margin: 0.5
   input:
@@ -17,6 +17,19 @@
           2024-10: 1000
           2024-11: 1000
           2024-12: 1000
+        ips_aporte_empleado:
+          2024-01: 90
+          2024-02: 90
+          2024-03: 90
+          2024-04: 90
+          2024-05: 90
+          2024-06: 90
+          2024-07: 90
+          2024-08: 90
+          2024-09: 90
+          2024-10: 90
+          2024-11: 90
+          2024-12: 90
         ingreso_laboral_independiente:
           2024-01: 1000
           2024-02: 1000
@@ -39,4 +52,4 @@
         jefes:
         - p1
   output:
-    irp_servicios_ingreso_bruto_anual: 24000  # calculée après correction : à vérifier
+    irp_servicios_ingreso_bruto_anual: 22920  # 24000 - 12 x 90 (aporte del trabajador, art. 63)
