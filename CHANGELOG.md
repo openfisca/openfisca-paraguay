@@ -1,5 +1,12 @@
 # Changelog
 
+### 0.5.2
+
+* Metadata change.
+* Details:
+  - `seguridad_social.ips.tasa_empleador_general`: link to the Ley N° 7446/2024 in the Gaceta Oficial (N° 269).
+  - `irp_capital`: comment cites Ley N° 6380/2019, art. 41 (IDU is a single and final payment for a resident natural person), checked on the BACN.
+
 ### 0.5.1
 
 * Technical improvement.
