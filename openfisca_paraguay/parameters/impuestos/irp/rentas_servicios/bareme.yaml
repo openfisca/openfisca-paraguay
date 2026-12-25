@@ -26,5 +26,7 @@ metadata:
   label_en: IRP Progressive Tax Rates
   reference:
     2020-01-01:
-      title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario Nacional, art. 69 (escala RSP)
-      href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+      - title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario Nacional, art. 69 (escala RSP)
+        href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+      - title: Decreto N° 2787/2019, art. 1 n° 4 (vigencia del IRP al 1-1-2020; Gaceta Oficial N° 214, 04-11-2019)
+        href: https://impuestospy.com/impuestos/decreto-n-2-787-2019

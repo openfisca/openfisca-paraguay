@@ -1,4 +1,9 @@
 description: Edad mínima para acceder al beneficio
 values:
-  2025-01-01:
+  2024-10-28:
     value: 65
+metadata:
+  unit: year
+  reference:
+    2024-10-28:
+      title: Ley N° 7322/2024 que establece la pensión universal para las personas adultas mayores, arts. 3 y 6 (Gaceta Oficial N° 215, 28-10-2024)

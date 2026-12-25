@@ -1,16 +1,16 @@
 description: Tasa de contribución del trabajador al Instituto de Previsión Social (Régimen General)
 values:
-  2024-01-01:
+  1992-12-31:
     value: 0.09
 metadata:
   short_label: Aporte Obrero IPS
   label_en: IPS Employee Contribution Rate
   unit: /1
   reference:
-    2024-01-01:
+    1992-12-31:
       title: Ley N° 98/1992, art. 2 (art. 17 a) del Decreto-Ley N° 1860/1950) - aporte obrero 9 %
       href: https://www.bacn.gov.py/leyes-paraguayas/4394/ley-n-98
   documentation: |
     La Ley N° 7446/2024 (Gaceta Oficial N° 269, 30-12-2024) no modifica el aporte obrero: reasigna
     al fondo de salud del IPS el 2,5 % patronal adicional (arts. 7 a 9). El valor del 9 % rige desde
-    la Ley 98/1992; la fecha 2024-01-01 es solo el inicio de la serie del modelo.
+    la Ley 98/1992; fecha 1992-12-31 (Ley N° 98 del 31-12-1992).
