@@ -1,5 +1,17 @@
 # Changelog
 
+### 0.5.3
+
+* Tax and benefit system evolution (history and references, no change of current values except the 2026 minimum wage).
+* Periods concerned: 1992-12-31 onwards.
+* Areas concerned: `parameters/laboral/salario_minimo`, `parameters/impuestos/iva`, `parameters/seguridad_social/ips`, `parameters/beneficios_sociales/adultos_mayores`.
+* Details (agreement with the « repères » guide, SOC-10):
+  - `laboral.salario_minimo.mensual` and `.diario`: history 2016-12-01 to 2026-07-01 (no change in 2020), with the decree of each step (Decretos 6414/2016 … 6225/2026); 2026-07-01: 3 044 000 / 117 077.
+  - `impuestos.iva.tasa_general` and `.tasa_reducida`: 2004-07-05 step (Ley N° 2421/2004, art. 6).
+  - `seguridad_social.ips.tasa_empleado_general`: start date 1992-12-31 (Ley N° 98/1992) instead of the conventional 2024-01-01.
+  - `impuestos.irp.rentas_servicios.bareme` and `.mna`: Decreto N° 2787/2019 (art. 1 no. 4, start date 2020-01-01) added to the references.
+  - `beneficios_sociales.adultos_mayores.pension_alimentaria.edad_minima`: start date 2024-10-28 (Ley N° 7322/2024, arts. 3 and 6) and reference.
+
 ### 0.5.2
 
 * Metadata change.

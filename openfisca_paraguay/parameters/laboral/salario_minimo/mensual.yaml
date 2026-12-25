@@ -1,15 +1,50 @@
 description: Salario mínimo legal mensual para actividades diversas no especificadas
 values:
+  2016-12-01:
+    value: 1964507
+  2017-07-01:
+    value: 2041123
+  2018-07-01:
+    value: 2112562
+  2019-07-01:
+    value: 2192839
+  2021-07-01:
+    value: 2289324
+  2022-07-01:
+    value: 2550307
+  2023-07-01:
+    value: 2680373
   2024-07-01:
     value: 2798309
   2025-07-01:
     value: 2899048
+  2026-07-01:
+    value: 3044000
 metadata:
   short_label: Salario Mínimo Legal
   label_en: Legal Minimum Monthly Wage
   unit: currency
   reference:
+    2016-12-01:
+      title: Decreto N° 6414/2016, art. 1 (Gaceta Oficial N° 234, 02-12-2016)
+    2017-07-01:
+      title: Historial de variación del Salario Mínimo (MTESS, Dirección del Trabajo), línea « Julio de 2017 » (decreto no identificado)
+    2018-07-01:
+      title: Decreto N° 9088/2018, art. 1 (Gaceta Oficial N° 119, 27-06-2018)
+    2019-07-01:
+      title: Decreto N° 2046/2019, art. 1 (Gaceta Oficial N° 125, 04-07-2019)
+    2021-07-01:
+      title: Decreto N° 5561/2021, art. 1, rectificado por el Decreto N° 5562/2021 (Gaceta Oficial N° 130, 30-06-2021)
+    2022-07-01:
+      title: Decreto N° 7270/2022, art. 1 (Gaceta Oficial N° 120, 22-06-2022)
+    2023-07-01:
+      title: Decreto N° 9584/2023, arts. 1-2 (Gaceta Oficial N° 124, 30-06-2023)
     2024-07-01:
-      title: Decreto del Poder Ejecutivo (Julio 2024)
+      title: Decreto N° 1909/2024 (texto de la Gaceta no identificado); Resolución MTESS N° 507/2024, art. 1
     2025-07-01:
-      title: Decreto del Poder Ejecutivo (Julio 2025)
+      title: Decreto N° 4122/2025, art. 2
+    2026-07-01:
+      title: Decreto N° 6225/2026, art. 2
+  documentation: |
+    Sin reajuste en 2020. Valores y textos según el guía « repères » Paraguay (dispositivo salaire_minimum,
+    textos leídos en la Gaceta Oficial salvo 2017, 2024, 2025 y 2026).
