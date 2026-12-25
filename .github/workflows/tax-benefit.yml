@@ -56,6 +56,9 @@ jobs:
 
           TITLE="OpenFisca-Paraguay"
 
+          # Languages of the viewer interface (required by legislation-parameters-explorer since 2026-12)
+          PUBLIC_LANGUAGES="es,en"
+
           # Path of file containing units used by French legislation parameters
           UNITS_FILE_PATH="../../../openfisca_paraguay/units.yaml"
           EOF
