@@ -26,7 +26,8 @@ class irp_capital_ingreso_gravado(Variable):
     definition_period = YEAR
 
     def formula(persona, period, parameters):
-        # Dividends of entities subject to the IDU are taxed by the IDU (arts. 40-43), not here.
+        # Dividends of entities subject to the IDU are taxed by the IDU (arts. 40-43), not here:
+        # for a resident natural person the IDU is a single and final payment (art. 41, last paragraph).
         dividendos_no_idu = persona("ingreso_dividendos_no_idu", period, options=[ADD])
         alquileres = persona("irp_capital_alquileres_renta_neta", period)
         # Interest and dividends not subject to the IDU are taxed on their full amount (art. 59).
