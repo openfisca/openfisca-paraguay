@@ -14,7 +14,16 @@ metadata:
   period: month
   reference:
     2022-01-01:
-      title: "INE, Principales Resultados de Pobreza Monetaria y Distribución de Ingresos 2025 (EPHC), cuadro 1, p. 6"
+      title: "INE, Principales Resultados de Pobreza Monetaria y Distribución de Ingresos 2025 (EPHC), cuadro 1, p. 6 (línea rural 2022)"
+      href: https://www.ine.gov.py/Publicaciones/Biblioteca/documento/308/Pobreza%20Monetaria_%20EPHC_2025_INE.pdf
+    2023-01-01:
+      title: "INE, Principales Resultados de Pobreza Monetaria y Distribución de Ingresos 2025 (EPHC), cuadro 1, p. 6 (línea rural 2023)"
+      href: https://www.ine.gov.py/Publicaciones/Biblioteca/documento/308/Pobreza%20Monetaria_%20EPHC_2025_INE.pdf
+    2024-01-01:
+      title: "INE, Principales Resultados de Pobreza Monetaria y Distribución de Ingresos 2025 (EPHC), cuadro 1, p. 6 (línea rural 2024)"
+      href: https://www.ine.gov.py/Publicaciones/Biblioteca/documento/308/Pobreza%20Monetaria_%20EPHC_2025_INE.pdf
+    2025-01-01:
+      title: "INE, Principales Resultados de Pobreza Monetaria y Distribución de Ingresos 2025 (EPHC), cuadro 1, p. 6 (línea rural 2025)"
       href: https://www.ine.gov.py/Publicaciones/Biblioteca/documento/308/Pobreza%20Monetaria_%20EPHC_2025_INE.pdf
 documentation: |
   Línea de pobreza extrema del área rural (G por persona y mes) del año de la encuesta. Aproximación del modelo: la
