@@ -1,0 +1,14 @@
+description: Número máximo de mujeres embarazadas participantes por familia
+values:
+  2020-01-01:
+    value: 1
+metadata:
+  short_label: Máximo embarazada
+  unit: /1
+  reference:
+    2020-01-01:
+      title: "Resolución MDS N° 433/2024, Manual Operativo del Programa Tekoporã, § 1.1.4 (componentes y número máximo de participantes por familia; sin montos)"
+      href: https://biblioteca.mds.gov.py
+documentation: |
+  Límites leídos en el Manual Operativo (Res. MDS 433/2024, 18-04-2024, § 1.1.4), aplicados desde 2020 por
+  convención (la CEPAL ya da 4 participantes por hogar con los montos de 2020).
