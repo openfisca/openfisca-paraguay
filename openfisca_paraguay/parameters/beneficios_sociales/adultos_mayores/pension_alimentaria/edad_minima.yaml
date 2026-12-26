@@ -1,9 +1,20 @@
 description: Edad mínima para acceder al beneficio
 values:
+  2020-07-02:
+    value: 65
   2024-10-28:
     value: 65
 metadata:
   unit: year
   reference:
+    2020-07-02:
+      - title: Ley N° 6381/2020, art. 2 (nuevo art. 1 de la Ley N° 3728/2009, "mayor de sesenta y cinco años") y nuevo art. 9 (vigencia a partir de seis meses de la promulgación) (Gaceta Oficial N° 10, 15-01-2020, pp. 3-4)
+        href: https://www.bacn.gov.py/leyes-paraguayas/9312/ley-n-6381-modifica-y-amplia-la-ley-n-372809-que-establece-el-derecho-a-la-pension-alimentaria-para-las-personas-adultas-mayores-en-situacion-de-pobreza
     2024-10-28:
       title: Ley N° 7322/2024 que establece la pensión universal para las personas adultas mayores, arts. 3 y 6 (Gaceta Oficial N° 215, 28-10-2024)
+  documentation: |
+    Datación 2020-07-02: la Ley 6381/2020 fue promulgada el 02-01-2020 (ficha BACN) y publicada el 15-01-2020; su
+    nuevo art. 9 dispone que entra en vigencia "a partir de seis meses de su promulgación" (texto leído en la
+    Gaceta Oficial N° 10, OCR); 02-01-2020 + 6 meses = 02-07-2020 (fecha calculada, no publicada). El texto
+    anterior de la Ley 3728/2009 no fue leído (no está en el corpus): no se fecha ningún valor antes de 2020-07-02.
+    Ley 7322/2024: la edad (65) se mantiene; deroga la Ley 6381/2020 (art. 19).
