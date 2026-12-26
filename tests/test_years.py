@@ -23,16 +23,7 @@ OUTSIDE_MODEL: set[str] = set()
 # Known gaps (debt, see the model backlog): parameters whose series starts after a survey year,
 # so the formula cannot compute before that date. {variable: first year it computes}. The test
 # fails if a gap disappears (remove it here) or if a new variable fails.
-KNOWN_GAPS = {
-    # Tekoporã: model values (base 450 000, health 150 000, education 100 000, cap 1 700 000; poverty line 293 000)
-    # carry no source and contradict the MDS page (112 500 / 50 000 per participant, 2026). No text fixing amounts
-    # was found (Res. MDS 433/2024 gives none; Tekoporã Mbarete 2023 raise: text unknown). Restructuring on press /
-    # MDS-page amounts (unit monthly vs bimonthly undecided) awaits the maintainer's decision.
-    "tekopora_bono_educacion_individual": "2025",
-    "tekopora_bono_salud_individual": "2025",
-    "tekopora_elegible": "2024",
-    "tekopora_monto_total": "2025",
-}
+KNOWN_GAPS: dict[str, str] = {}
 
 # 3. No net-to-gross inversion in the model: one mode.
 MODES = {"direct": {}}

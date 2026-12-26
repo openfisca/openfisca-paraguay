@@ -1,0 +1,28 @@
+description: Monto máximo de transferencia de Tekoporã por familia (mensual)
+values:
+  2020-01-01:
+    value: 430000
+  2023-09-01:
+    value: 537500
+metadata:
+  short_label: Tope por familia
+  label_en: Family ceiling
+  unit: currency
+  period: month
+  reference:
+    2020-01-01:
+      title: "Prensa: Hoy, 'Tekoporâ Mbarete: otras mil familias cobrarán con tarjetas', 22-03-2024 (montos de G. 430.000 a G. 537.500; pagos antes cada dos meses, luego mensuales)"
+      href: https://www.hoy.com.py/nacionales/2024/03/22/tekopora-mbarete-otras-mil-familias-cobraran-con-tarjetas
+    2023-09-01:
+      title: "Prensa: ABC Color, 'Tekoporã Mbarete: Gobierno aumenta el subsidio en un 25%', 30-08-2023 ('Los montos máximos quedan en G. 537.500'); Prensa: Hoy, 'Tekoporâ Mbarete: otras mil familias cobrarán con tarjetas', 22-03-2024 (montos de G. 430.000 a G. 537.500; pagos antes cada dos meses, luego mensuales)"
+      href: https://www.abc.com.py/politica/2023/08/30/tekopora-mbarete-gobierno-aumenta-el-subsidio-en-un-25/
+documentation: |
+  Tope tomado de la prensa (430 000 antes del aumento de 2023, 537 500 después); no figura en la Res. MDS 433/2024.
+  La suma teórica de todos los componentes (887 500) lo supera; otra cifra de prensa (« tope 500 000 », ABC
+  28-10-2026) no se retiene.
+  ADVERTENCIA: montos de prensa y de la página del MDS, no de un texto normativo (ningún decreto ni resolución que
+  fije los montos fue encontrado; la Res. MDS 433/2024 no da montos). Valores tratados como MENSUALES (decisión del
+  autor, 26-12-2026). La prensa (Hoy, 22-03-2024) indica que los pagos eran cada dos meses antes de Tekoporã
+  Mbarete (2023) y mensuales después: los montos anteriores a 2023-09-01 podrían ser por bimestre (riesgo de un
+  factor 2). Revisar si aparece un texto (Gaceta de 09-2023, anexo de gastos, objeto 846).
+  Fecha de 2023-09-01 convencional (aumento del 25 % anunciado el 30-08-2023; la prensa también cita julio).

@@ -1,7 +1,23 @@
-description: Línea de pobreza extrema per cápita mensual
+description: Línea de pobreza extrema per cápita mensual (INE, área rural), usada como criterio de elegibilidad de Tekoporã
 values:
+  2022-01-01:
+    value: 308878
+  2023-01-01:
+    value: 328289
   2024-01-01:
-    value: 293000
+    value: 357891
+  2025-01-01:
+    value: 376816
 metadata:
+  short_label: Umbral pobreza extrema
   unit: currency
-  short_label: Umbral Pobreza Extrema
+  period: month
+  reference:
+    2022-01-01:
+      title: "INE, Principales Resultados de Pobreza Monetaria y Distribución de Ingresos 2025 (EPHC), cuadro 1, p. 6"
+      href: https://www.ine.gov.py/Publicaciones/Biblioteca/documento/308/Pobreza%20Monetaria_%20EPHC_2025_INE.pdf
+documentation: |
+  Línea de pobreza extrema del área rural (G por persona y mes) del año de la encuesta. Aproximación del modelo: la
+  focalización real de Tekoporã usa el Índice de Calidad de Vida (ICV), no el ingreso; se retiene la línea rural
+  (programa sobre todo rural). Líneas urbanas: 338 225 (2022), 359 480 (2023), 391 894 (2024), 412 618 (2025).
+  Reemplaza el valor anterior de 293 000 desde 2024, sin fuente.

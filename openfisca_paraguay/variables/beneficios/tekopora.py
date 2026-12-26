@@ -6,31 +6,42 @@ from openfisca_paraguay.entities import Familia, Persona
 class tekopora_monto_total(Variable):
     value_type = float
     entity = Familia
-    label = "Monto total de transferencia Tekoporã"
+    label = "Monto mensual de transferencia Tekoporã"
     definition_period = MONTH
+    documentation = """
+    Estructura del MDS: bono alimentario familiar + un monto por participante (niños/as y adolescentes, embarazada,
+    adulto mayor sin pensión universal, discapacidad leve) + un monto por persona con discapacidad severa, dentro
+    de los máximos de participantes del Manual Operativo (Res. MDS 433/2024) y de un tope por familia; las
+    familias indígenas perciben un monto fijo.
+    ADVERTENCIA: montos de prensa / página del MDS, tratados como mensuales (ver los parámetros).
+    """
 
     def formula(familia, period, parameters):
+        tk = parameters(period).beneficios_sociales.tekopora
         elegible = familia("tekopora_elegible", period)
 
-        monto_base = parameters(period).beneficios_sociales.tekopora.monto_base
+        def contar(variable, maximo):
+            return min_(familia.sum(familia.members(variable, period)), maximo)
 
-        # Sum bonuses
-        # Need to iterate over members to calc bonuses
-        # Simplified: Calculating per family components
-        # Note: OpenFisca usually aggregates from person to family
-
-        bono_salud = familia.sum(
-            familia.members("tekopora_bono_salud_individual", period)
+        participantes = (
+            contar("tekopora_participante_nino", tk.maximos.ninos)
+            + contar("embarazada", tk.maximos.embarazada)
+            + contar("tekopora_participante_adulto_mayor", tk.maximos.adulto_mayor)
+            + contar("discapacidad_leve", tk.maximos.discapacidad_leve)
         )
-        bono_educ = familia.sum(
-            familia.members("tekopora_bono_educacion_individual", period)
+        severos = contar("discapacidad_severa", tk.maximos.discapacidad_severa)
+
+        composicion = (
+            tk.montos.bono_alimentario
+            + participantes * tk.montos.por_participante
+            + severos * tk.montos.discapacidad_severa
         )
-
-        total = monto_base + bono_salud + bono_educ
-
-        tope = parameters(period).beneficios_sociales.tekopora.limite_hogar
-
-        return where(elegible, min_(total, tope), 0)
+        monto = where(
+            familia("familia_indigena", period),
+            tk.montos.familia_indigena,
+            min_(composicion, tk.montos.tope_familia),
+        )
+        return where(elegible, monto, 0)
 
 
 class tekopora_elegible(Variable):
@@ -38,43 +49,75 @@ class tekopora_elegible(Variable):
     entity = Familia
     label = "Elegibilidad para Tekoporã"
     definition_period = MONTH
+    documentation = """
+    Aproximación: ingreso per cápita bajo la línea de pobreza extrema (INE, rural) y al menos un participante
+    posible (niño/a o adolescente, embarazada, persona con discapacidad). La focalización real usa el ICV.
+    """
 
     def formula(familia, period, parameters):
-        ingreso_per_capita = familia(
-            "ingreso_familiar_per_capita", period
-        )  # Placeholder variable
+        ingreso_per_capita = familia("ingreso_familiar_per_capita", period)
         linea = parameters(period).beneficios_sociales.tekopora.umbral_pobreza_extrema
+        miembros = familia.members
+        tiene_participante = familia.any(
+            miembros("es_menor", period)
+            + miembros("embarazada", period)
+            + miembros("discapacidad_leve", period)
+            + miembros("discapacidad_severa", period)
+        )
+        return (ingreso_per_capita < linea) & tiene_participante
 
-        es_pobre_extremo = ingreso_per_capita < linea
-        # Include logic for demographics (pregnant, disabled, kids, etc)
-        # Simplified:
-        tiene_menores = familia.any(familia.members("es_menor", period))
 
-        return es_pobre_extremo & tiene_menores
-
-
-class tekopora_bono_salud_individual(Variable):
-    value_type = float
+class tekopora_participante_nino(Variable):
+    value_type = bool
     entity = Persona
-    label = "Bono salud individual"
+    label = "Niño/a o adolescente participante de Tekoporã (0-17 años)"
     definition_period = MONTH
 
     def formula(persona, period, parameters):
-        edad = persona("edad", period)
-        monto = parameters(period).beneficios_sociales.tekopora.bono_salud
-        return where(edad < 6, monto, 0)
+        return persona("es_menor", period)
 
 
-class tekopora_bono_educacion_individual(Variable):
-    value_type = float
+class tekopora_participante_adulto_mayor(Variable):
+    value_type = bool
     entity = Persona
-    label = "Bono educación individual"
+    label = "Adulto mayor participante de Tekoporã (sin pensión universal)"
     definition_period = MONTH
 
     def formula(persona, period, parameters):
-        edad = persona("edad", period)
-        monto = parameters(period).beneficios_sociales.tekopora.bono_educacion
-        return where((edad >= 6) & (edad <= 18), monto, 0)
+        edad_minima = parameters(
+            period
+        ).beneficios_sociales.adultos_mayores.pension_alimentaria.edad_minima
+        return (persona("edad", period) >= edad_minima) & (
+            persona("paam_monto", period) <= 0
+        )
+
+
+class embarazada(Variable):
+    value_type = bool
+    entity = Persona
+    label = "Mujer embarazada"
+    definition_period = MONTH
+
+
+class discapacidad_leve(Variable):
+    value_type = bool
+    entity = Persona
+    label = "Persona con discapacidad leve"
+    definition_period = MONTH
+
+
+class discapacidad_severa(Variable):
+    value_type = bool
+    entity = Persona
+    label = "Persona con discapacidad severa"
+    definition_period = MONTH
+
+
+class familia_indigena(Variable):
+    value_type = bool
+    entity = Familia
+    label = "Familia indígena"
+    definition_period = MONTH
 
 
 # Helper vars

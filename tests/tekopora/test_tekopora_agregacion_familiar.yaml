@@ -39,7 +39,7 @@
         miembros: [hijo, hija]
   output:
     tekopora_elegible: true
-    tekopora_monto_total: 700000  # 450 000 base + 150 000 salud (hijo) + 100 000 educación (hija)
+    tekopora_monto_total: 212500  # 112 500 bono alimentario + 2 x 50 000 (hijo, hija); 200 000 < línea rural 376 816
 
 - name: tekopora_elegible is false without minors
   period: 2025-03
@@ -54,3 +54,51 @@
   output:
     tekopora_elegible: false
     tekopora_monto_total: 0
+
+- name: tekopora_monto_total caps children at 4 and the family at 537 500 (2025)
+  period: 2025-03
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      madre: {salario_bruto: 0, edad: 30, embarazada: true}
+      h1: {edad: 1}
+      h2: {edad: 3}
+      h3: {edad: 5}
+      h4: {edad: 8}
+      h5: {edad: 12, discapacidad_severa: true}
+    familias:
+      f1:
+        jefes: [madre]
+        miembros: [h1, h2, h3, h4, h5]
+  output:
+    # 112 500 + (4 niños + 1 embarazada) x 50 000 + 187 500 = 550 000 > tope 537 500
+    tekopora_monto_total: 537500
+
+- name: tekopora_monto_total before Tekoporã Mbarete (2023-06) uses the 2020 amounts
+  period: 2023-06
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      madre: {salario_bruto: 0, edad: 30}
+      hijo: {edad: 4}
+    familias:
+      f1:
+        jefes: [madre]
+        miembros: [hijo]
+  output:
+    tekopora_monto_total: 130000  # 90 000 + 40 000
+
+- name: an indigenous family receives the fixed amount
+  period: 2025-03
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      madre: {salario_bruto: 0, edad: 30}
+      hijo: {edad: 4}
+    familias:
+      f1:
+        jefes: [madre]
+        miembros: [hijo]
+        familia_indigena: true
+  output:
+    tekopora_monto_total: 281250

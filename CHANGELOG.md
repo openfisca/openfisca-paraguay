@@ -1,10 +1,14 @@
 # Changelog
 
-### 0.5.7
+### 0.6.0
 
-* Tax and benefit system evolution.
-* Periods concerned: 2025-01-01 onwards.
+* Tax and benefit system evolution. Breaking: removes the variables `tekopora_bono_salud_individual` and `tekopora_bono_educacion_individual` and the parameters `tekopora.monto_base`, `bono_salud`, `bono_educacion`, `bono_adulto_mayor`, `bono_discapacidad`, `limite_hogar` (no known downstream use; `tekopora_monto_total` and `tekopora_elegible` keep their names).
+* Periods concerned: 2020-01-01 onwards.
 * Details:
+  - Tekoporã rebuilt on the MDS structure: family food bonus + amount per participant (children 0-17 up to 4, pregnant woman, older adult without the universal pension, mild disability, 1 each) + amount per person with severe disability (up to 2), within a family ceiling; indigenous families receive a fixed amount. Maximum participants from the operating manual (Res. MDS 433/2024). Amounts: 2020 (CEPAL) 90 000 / 40 000 / 150 000 / 225 000, ceiling 430 000; from 2023-09-01 (Tekoporã Mbarete, +25 %) 112 500 / 50 000 / 187 500 / 281 250, ceiling 537 500. WARNING: press / MDS page values, no normative text; treated as MONTHLY (maintainer's decision); the press says payments were bimonthly before 2023, so pre-2023-09 amounts may be per two months.
+  - New input variables: `embarazada`, `discapacidad_leve`, `discapacidad_severa` (Persona), `familia_indigena` (Familia).
+  - Eligibility threshold `tekopora.umbral_pobreza_extrema`: INE rural extreme poverty line 2022-2025 (308 878 to 376 816) instead of the unsourced 293 000 from 2024.
+  - `KNOWN_GAPS` is now empty.
   - `beneficios_sociales.escolar.hambre_cero.valor_diario`: 18 000 G from 2025-01-01 instead of the unsourced 15 000 G. Source: statement of the MDS vice-minister reported by the press (Última Hora, 02-11-2026: average cost about USD 3, i.e. G 18 000, per pupil; 2024 contract prices still in force). Provisional, flagged as press / MDS statement, Ley 7264/2024 (Gaceta Oficial N° 66) read: it sets no per-pupil amount (art. 10 delegates technical regulations to the MDS); Decreto 1584/2024 still to be read.
 
 ### 0.5.6
