@@ -1,8 +1,8 @@
 # Changelog
 
-### Unreleased
+### 0.5.5
 
-* Tax and benefit system evolution (no version bump: maintainer's decision).
+* Tax and benefit system evolution. Removes the parameter `pension_alimentaria.monto` (no known downstream use; `paam_monto` unchanged as a variable).
 * Periods concerned: 2020-07-02 onwards.
 * Areas concerned: `parameters/beneficios_sociales/adultos_mayores/pension_alimentaria`, `variables/beneficios/pension_adultos_mayores.py`.
 * Details:
