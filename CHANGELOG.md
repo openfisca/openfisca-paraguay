@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.6.1
+
+* Technical improvement. Removes two unused parameters without a source: `beneficios_sociales.discapacidad.pension.monto` (869 700 from 2025) and `laboral.salario_minimo.hora` (12 080 from 2025-07-01); no variable and no known downstream package used them.
+* Details:
+  - `index.yaml` titles for the 18 parameter folders (explorer rule, `ppg-explorer audit`).
+  - `tekopora.umbral_pobreza_extrema`: a dated reference for each value (2022-2025).
+  - `ppg-explorer audit`: 18/18 folders titled, 25/25 parameters with dated references.
+
 ### 0.6.0
 
 * Tax and benefit system evolution. Breaking: removes the variables `tekopora_bono_salud_individual` and `tekopora_bono_educacion_individual` and the parameters `tekopora.monto_base`, `bono_salud`, `bono_educacion`, `bono_adulto_mayor`, `bono_discapacidad`, `limite_hogar` (no known downstream use; `tekopora_monto_total` and `tekopora_elegible` keep their names).
