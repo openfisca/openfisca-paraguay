@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.5.6
+
+* Tax and benefit system evolution.
+* Periods concerned: 2020-01-01 onwards.
+* Details:
+  - `seguridad_social.ips.tasa_empleador_general`: 16.5 % dated 2020-01-01 instead of the conventional 2024-01-01; references for each component of the additional 2.5 % (MSPyBS 1 %: Ley 446/1957, Ley 1429/1999; paludismo 0.5 %: Ley 432/1973, extended, Ley 6469/2019 art. 76; SNPP 1 %: Ley 1265/1987, Ley 1652/2000).
+  - `beneficios_sociales.escolar.hambre_cero.valor_diario`: 0 from 2022-01-01 (programme created by Ley 7264/2024); the 15 000 G from 2025 is documented as unsourced.
+  - `ips_aporte_empleador` and `hambre_cero_valor_mensual` removed from `KNOWN_GAPS`.
+
 ### 0.5.5
 
 * Tax and benefit system evolution. Removes the parameter `pension_alimentaria.monto` (no known downstream use; `paam_monto` unchanged as a variable).
