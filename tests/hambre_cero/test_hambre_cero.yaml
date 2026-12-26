@@ -1,0 +1,34 @@
+# Hambre Cero: 18 000 G per school day (MDS statement, provisional) x 180 school days / 12 = 270 000 G per month on average.
+- name: Hambre Cero is 0 before Ley 7264/2024 (March 2024)
+  period: 2024-03
+  input:
+    edad: 10
+  output:
+    hambre_cero_valor_mensual: 0
+
+- name: Hambre Cero from April 2024 (Ley 7264/2024, Gaceta Oficial 05-04-2024) is the monthly average of 180 school days
+  period: 2024-04
+  absolute_error_margin: 0.5
+  input:
+    edad: 10
+  output:
+    hambre_cero_valor_mensual: 270000
+
+- name: Hambre Cero in a school holiday month is the same monthly average (no seasonality modelled)
+  period: 2025-01
+  absolute_error_margin: 0.5
+  input:
+    edad: 18
+  output:
+    hambre_cero_valor_mensual: 270000
+
+- name: Hambre Cero is 0 outside the age approximation of the enrolled population (4 and 19 years)
+  period: 2025-06
+  input:
+    personas:
+      nino:
+        edad: 4
+      joven:
+        edad: 19
+  output:
+    hambre_cero_valor_mensual: [0, 0]

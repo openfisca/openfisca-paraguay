@@ -1,0 +1,23 @@
+description: Días de clase por año escolar en que el Programa Hambre Cero sirve una ración por estudiante
+values:
+  2022-01-01:
+    value: 0
+  2024-04-01:
+    value: 180
+metadata:
+  short_label: Días de clase por año
+  label_en: School days per year
+  unit: /1
+  reference:
+    2022-01-01:
+      title: Ningún día de servicio antes de la Ley N° 7264/2024 (programa inexistente; el PAEP, Ley N° 5210/2014, no se modela)
+      href: https://www.gacetaoficial.gov.py/index/getDocumento/87422
+    2024-04-01:
+      title: 'Decreto N° 1584/2024, art. 5 (la alimentación escolar "deberá cubrir todos los días del año lectivo, desde el primer al último día de clases, definido por el calendario escolar"); número de días: MDS, "Hambre Cero en las Escuelas — Informaciones generales" (2025), 180 días del calendario escolar'
+      href: https://hambrecero.gobiernodelparaguay.gov.py/wp-content/uploads/2025/03/HAMBRE-CERO_INFORMACIONES-GENERALES.pdf
+  documentation: |
+    El Decreto N° 1584/2024 (art. 5, Gaceta Oficial, https://www.gacetaoficial.gov.py/index/getDocumento/88319)
+    remite al calendario escolar; el MDS cita 180 días del calendario escolar en 2025, y sus cifras de 2025
+    (175 907 160 raciones para 977 262 estudiantes) dan exactamente 180 raciones por estudiante. Se aplica el mismo
+    número desde abril de 2024 (decisión del autor, 26-12-2026), a falta de la resolución del MEC sobre el
+    calendario escolar de cada año. Sustituir por el número de días del calendario escolar oficial cuando se lea.

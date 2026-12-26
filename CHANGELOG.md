@@ -1,5 +1,16 @@
 # Changelog
 
+### 0.7.0
+
+* Tax and benefit system evolution.
+* Periods concerned: 2024-04-01 onwards.
+* Details:
+  - `hambre_cero_valor_mensual`: monthly average of 180 school days (daily value x `dias_clase_anuales` / 12 = 270 000 G) instead of 20 days every month (360 000 G), and non-zero from April 2024 (Ley 7264/2024, Gaceta Oficial 05-04-2024; Decreto 1584/2024) instead of 2025. Author's decision of 26-12-2026 (option B, applied as option A: see below).
+  - New parameter `beneficios_sociales.escolar.hambre_cero.dias_clase_anuales`: 180 from 2024-04-01 (Decreto 1584/2024 art. 5: every day of the school year; 180 days of the school calendar cited by the MDS, "Hambre Cero en las Escuelas — Informaciones generales", 2025). 0 before (programme did not exist).
+  - `valor_diario`: 18 000 G from 2024-04-01 instead of 2025-01-01 (same provisional source: MDS statement in the press about 2024 contract prices); the 2022 reference no longer cites the 2024 law as if it were dated 2022.
+  - Population still approximated by age 5-18: Decreto 1584/2024 art. 4 serves ENROLLED pupils (early, basic and secondary education, public or subsidised private schools), but the quarterly EPHC used by openfisca-paraguay-data has no education module (ED08 attendance, ED09 sector). To be replaced by enrolment when the data contain it.
+  - New YAML tests `tests/hambre_cero/`.
+
 ### 0.6.1
 
 * Technical improvement. Removes two unused parameters without a source: `beneficios_sociales.discapacidad.pension.monto` (869 700 from 2025) and `laboral.salario_minimo.hora` (12 080 from 2025-07-01); no variable and no known downstream package used them.

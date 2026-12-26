@@ -2,7 +2,7 @@ description: Valor monetario equivalente diario por estudiante del Programa Hamb
 values:
   2022-01-01:
     value: 0
-  2025-01-01:
+  2024-04-01:
     value: 18000
 metadata:
   short_label: Valor Hambre Cero
@@ -10,21 +10,23 @@ metadata:
   unit: currency
   reference:
     2022-01-01:
-      title: Ley N° 7264/2024 - Que crea el Fondo Nacional de Alimentación Escolar "Hambre Cero en las Escuelas" (Gaceta Oficial N° 66, 05-04-2024)
-      href: https://www.bacn.gov.py/leyes-paraguayas/12338/x
-    2025-01-01:
-      title: 'Prensa / declaración MDS (no normativa): Última Hora, "Hambre Cero: Gasto casi se duplica, pero no por costo, según Gobierno", 02-11-2026 (viceministro de Administración Financiera del MDS, Raúl Antonio Ramírez: costo promedio de ~USD 3, aprox. G. 18.000, por alumno; precios de las adjudicaciones de 2024 vigentes)'
+      title: Ninguna prestación por estudiante antes de la Ley N° 7264/2024 (el PAEP, Ley N° 5210/2014, no se modela; véase la documentación)
+      href: https://www.gacetaoficial.gov.py/index/getDocumento/87422
+    2024-04-01:
+      title: 'Ley N° 7264/2024 (Gaceta Oficial N° 66, 05-04-2024) para la fecha; monto: declaración del MDS en la prensa (no normativa), Última Hora, "Hambre Cero: Gasto casi se duplica, pero no por costo, según Gobierno", 02-11-2026 (viceministro de Administración Financiera del MDS, Raúl Antonio Ramírez: costo promedio de ~USD 3, aprox. G. 18.000, por alumno; precios de las adjudicaciones de 2024 vigentes)'
       href: https://www.ultimahora.com/hambre-cero-gasto-casi-se-duplica-pero-no-por-costo-segun-gobierno
   documentation: |
-    0 antes de 2025: el programa Hambre Cero no existía antes de la Ley N° 7264/2024; sus primeras prestaciones
-    (piloto en 90 distritos) comenzaron en agosto de 2024 y la extensión a todos los distritos en febrero de 2025
-    (anuncios oficiales y prensa, no un texto normativo). El anterior Programa de Alimentación Escolar (PAEP,
-    Ley N° 5210/2014) no se modela: no tiene monto por estudiante fijado por ley (precios de adjudicación
-    variables; promedio 13 877 G por ración en 2023 según el MEF).
-    El valor de 18 000 G por día desde 2025 es una DECLARACIÓN del MDS en la prensa (Última Hora, 02-11-2026:
-    costo promedio por plato/alumno de ~USD 3, aprox. 18 000 G, con precios adjudicados en 2024 y sin ajuste
-    posterior), no un texto normativo. Valor provisional (decisión del autor, 26-12-2026).
-    La Ley N° 7264/2024 (Gaceta Oficial N° 66, leída el 26-12-2026 en la copia publicada por el MDS,
-    biblioteca.mds.gov.py/handle/123456789/1642) no fija ningún monto por estudiante: su art. 10 encarga al Poder
-    Ejecutivo, a través del MDS, los reglamentos técnicos de la alimentación escolar. Queda por leer el Decreto
-    N° 1584/2024 (Gaceta Oficial N° 80) y los reglamentos técnicos del MDS; sustituir este valor si fijan un monto.
+    0 antes de abril de 2024: el programa Hambre Cero no existía antes de la Ley N° 7264/2024 (Gaceta Oficial N° 66,
+    05-04-2024) y de su Decreto reglamentario N° 1584/2024 (24-04-2024), que crea el programa "Hambre Cero en Nuestras
+    Escuelas". El valor rige desde el 1 de abril de 2024 (primer mes de vigencia de la ley; granularidad mensual).
+    Las primeras prestaciones (piloto en 90 distritos) comenzaron en agosto de 2024 según el MDS: el modelo no
+    representa el despliegue progresivo. El anterior Programa de Alimentación Escolar (PAEP, Ley N° 5210/2014) no se
+    modela: no tiene monto por estudiante fijado por ley.
+    El valor de 18 000 G por día es una DECLARACIÓN del MDS en la prensa (Última Hora, 02-11-2026: costo promedio por
+    plato/alumno de ~USD 3, aprox. 18 000 G, con precios adjudicados en 2024 y sin ajuste posterior), no un texto
+    normativo. Se aplica desde 2024 porque se refiere a los precios adjudicados en 2024. Valor provisional (decisión
+    del autor, 26-12-2026).
+    Ningún texto oficial identificado fija un monto por estudiante: la Ley N° 7264/2024 fija los recursos del fondo
+    (art. 2), el Decreto N° 1584/2024 los destinatarios (art. 4) y el CONAE precios tope por ración (Resolución CONAE
+    N° 053/2024, anexo 1: de 12 236 a 18 924 G por almuerzo o cena y 2 300 G por desayuno o merienda). Sustituir este
+    valor si un texto fija un monto.
