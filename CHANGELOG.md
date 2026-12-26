@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.5.4
+
+* Technical improvement.
+* Details:
+  - Add `tests/test_years.py` (socle template, public-policy-guides/core `docs/conventions/tests-modeles.md`): every
+    variable with a formula computes for each survey and typical-case year (2022-2026), run by `make test`.
+  - Known gaps listed in `KNOWN_GAPS` (series starting after 2022): `hambre_cero_valor_mensual`, `ips_aporte_empleador`,
+    `paam_monto`, Tekoporã variables. The test fails if a new variable fails or if a gap closes.
+
 ### 0.5.3
 
 * Tax and benefit system evolution (history and references, no change of current values except the 2026 minimum wage).
