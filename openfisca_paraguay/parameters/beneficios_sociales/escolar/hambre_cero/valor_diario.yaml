@@ -3,7 +3,7 @@ values:
   2022-01-01:
     value: 0
   2025-01-01:
-    value: 15000
+    value: 18000
 metadata:
   short_label: Valor Hambre Cero
   label_en: Zero Hunger Daily Value
@@ -13,13 +13,15 @@ metadata:
       title: Ley N° 7264/2024 - Que crea el Fondo Nacional de Alimentación Escolar "Hambre Cero en las Escuelas" (Gaceta Oficial N° 66, 05-04-2024)
       href: https://www.bacn.gov.py/leyes-paraguayas/12338/x
     2025-01-01:
-      title: Ley N° 7264/2024 - Que crea el Fondo Nacional de Alimentación Escolar
+      title: 'Prensa / declaración MDS (no normativa): Última Hora, "Hambre Cero: Gasto casi se duplica, pero no por costo, según Gobierno", 02-11-2026 (viceministro de Administración Financiera del MDS, Raúl Antonio Ramírez: costo promedio de ~USD 3, aprox. G. 18.000, por alumno; precios de las adjudicaciones de 2024 vigentes)'
+      href: https://www.ultimahora.com/hambre-cero-gasto-casi-se-duplica-pero-no-por-costo-segun-gobierno
   documentation: |
     0 antes de 2025: el programa Hambre Cero no existía antes de la Ley N° 7264/2024; sus primeras prestaciones
     (piloto en 90 distritos) comenzaron en agosto de 2024 y la extensión a todos los distritos en febrero de 2025
     (anuncios oficiales y prensa, no un texto normativo). El anterior Programa de Alimentación Escolar (PAEP,
     Ley N° 5210/2014) no se modela: no tiene monto por estudiante fijado por ley (precios de adjudicación
     variables; promedio 13 877 G por ración en 2023 según el MEF).
-    El valor de 15 000 G por día desde 2025 NO tiene fuente: ni la Ley 7264/2024 ni el Decreto N° 1584/2024
-    (no leídos) se verificaron; la única referencia pública es un costo de ~18 000 G por plato declarado por el
-    MDS (prensa, 2026). Valor a revisar.
+    El valor de 18 000 G por día desde 2025 es una DECLARACIÓN del MDS en la prensa (Última Hora, 02-11-2026:
+    costo promedio por plato/alumno de ~USD 3, aprox. 18 000 G, con precios adjudicados en 2024 y sin ajuste
+    posterior), no un texto normativo. Valor provisional (decisión del autor, 26-12-2026), a sustituir en cuanto se
+    lean la Ley N° 7264/2024 (Gaceta Oficial N° 66) o el Decreto N° 1584/2024 (Gaceta Oficial N° 80).

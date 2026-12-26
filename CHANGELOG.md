@@ -1,5 +1,12 @@
 # Changelog
 
+### 0.5.7
+
+* Tax and benefit system evolution.
+* Periods concerned: 2025-01-01 onwards.
+* Details:
+  - `beneficios_sociales.escolar.hambre_cero.valor_diario`: 18 000 G from 2025-01-01 instead of the unsourced 15 000 G. Source: statement of the MDS vice-minister reported by the press (Última Hora, 02-11-2026: average cost about USD 3, i.e. G 18 000, per pupil; 2024 contract prices still in force). Provisional, flagged as press / MDS statement, to be replaced once Ley 7264/2024 or Decreto 1584/2024 is read.
+
 ### 0.5.6
 
 * Tax and benefit system evolution.
