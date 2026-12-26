@@ -40,6 +40,7 @@ lint:
 
 test: clean
 	openfisca test --country-package openfisca_paraguay tests
+	pytest tests/test_years.py -o addopts="" -q
 
 serve-local: build
 	openfisca serve --country-package openfisca_paraguay
