@@ -1,18 +1,29 @@
 description: Tasa de contribución del empleador al Instituto de Previsión Social (Régimen General), incluido el aporte adicional del 2,5 %
 values:
-  2024-01-01:
+  2020-01-01:
     value: 0.165
 metadata:
   short_label: Aporte Patronal IPS
   label_en: IPS Employer Contribution Rate
   unit: /1
   reference:
-    2024-01-01:
+    2020-01-01:
       - title: Ley N° 98/1992, art. 2 (art. 17 b) del Decreto-Ley N° 1860/1950) - aporte patronal 14 %
         href: https://www.bacn.gov.py/leyes-paraguayas/4394/ley-n-98
-      - title: Ley N° 7446/2024, arts. 7 y 9 - aporte adicional del empleador del 2,5 % (Gaceta Oficial N° 269, 30-12-2024)
+      - title: Ley N° 446/1957, art. 1 (aprueba el Decreto-Ley N° 103/1956, aporte del 1 % para el MSPyBS) y Ley N° 1429/1999, art. 1 (IPS agente recaudador)
+        href: https://www.bacn.gov.py/leyes-paraguayas/2629/x
+      - title: Ley N° 432/1973, arts. 1-3 (0,50 % para la erradicación del paludismo, IPS agente recaudador), prorrogado; Ley N° 6469/2019 (Presupuesto General de la Nación 2020), art. 76 (el IPS sigue transfiriendo el 0,50 % de la Ley 432/73)
+        href: https://www.bacn.gov.py/leyes-paraguayas/9115/x
+      - title: Ley N° 1265/1987, art. 29, y Ley N° 1652/2000, art. 7 f) - aporte patronal del 1 % para el SNPP
+        href: https://www.bacn.gov.py/leyes-paraguayas/1733/x
+      - title: Ley N° 7446/2024, arts. 7 y 9 - el aporte adicional del 2,5 % "previsto en las normativas" vigentes (Gaceta Oficial N° 269, 30-12-2024)
         href: https://www.gacetaoficial.gov.py/index/getDocumento/90196
   documentation: |
-    14 % (Ley 98/1992) + 2,5 % adicional = 16,5 %. La Ley N° 7446/2024 no cambia la tasa total:
-    reasigna el 2,5 % al fondo de salud del IPS a razón de 0,5 punto por ejercicio desde 2025
-    (completo en 2029, art. 9); el resto lo transfiere el IPS al MSPyBS y al MTESS.
+    14 % (Ley 98/1992) + 2,5 % adicional = 16,5 %. El 2,5 % no es aporte al IPS propiamente dicho: el IPS lo recauda
+    para el MSPyBS (1 %), el SENEPA (0,5 %, paludismo) y el SNPP (1 %); se incluye aquí como costo total del empleador.
+    Fecha 2020-01-01: primer ejercicio en que los textos leídos atestiguan los tres componentes en vigor (la prórroga
+    del 0,5 % solo se lee en las leyes de presupuesto; la de 2020 es la más reciente leída). Las leyes de presupuesto
+    2021-2023 no fueron leídas; la Ley N° 7446/2024 confirma el 2,5 % vigente a fines de 2024. No se fecha nada antes
+    de 2020 (la Ley 98/1992 reescribe el art. 17 b sin la cláusula del 2,5 % de la Ley 427/1973).
+    La Ley N° 7446/2024 no cambia la tasa total: reasigna el 2,5 % al fondo de salud del IPS a razón de 0,5 punto por
+    ejercicio desde 2025 (completo en 2029, art. 9).

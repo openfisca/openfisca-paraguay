@@ -24,17 +24,10 @@ OUTSIDE_MODEL: set[str] = set()
 # so the formula cannot compute before that date. {variable: first year it computes}. The test
 # fails if a gap disappears (remove it here) or if a new variable fails.
 KNOWN_GAPS = {
-    # Hambre Cero daily value (15 000 G.): series starts 2025-01-01 and has no source (Ley 7264/2024, published
-    # 2024-04-05, creates the FONAE; its text and the decree fixing a daily value were not read; whether the
-    # programme paid anything before 2025 is not established). Needs the Ley 7264 article on the amount.
-    "hambre_cero_valor_mensual": "2025",
-    # Employer rate 16.5 % dated 2024-01-01 (conventional date). Ley 98/1992 (14 %, 1992-12-31) is read, but the
-    # 2.5 % additional contribution before Ley 7446/2024 (Gaceta 269, 2024-12-30) has no text establishing its
-    # legal basis or rate in 2022-2023 (components SNPP 1 %, MSPyBS 1 %, paludismo 0.5 % expired 1979: unresolved).
-    "ips_aporte_empleador": "2024",
     # Tekoporã: model values (base 450 000, health 150 000, education 100 000, cap 1 700 000; poverty line 293 000)
     # carry no source and contradict the MDS page (112 500 / 50 000 per participant, 2026). No text fixing amounts
-    # was found (Res. MDS 433/2024 gives none; Tekoporã Mbarete 2023 raise: text unknown).
+    # was found (Res. MDS 433/2024 gives none; Tekoporã Mbarete 2023 raise: text unknown). Restructuring on press /
+    # MDS-page amounts (unit monthly vs bimonthly undecided) awaits the maintainer's decision.
     "tekopora_bono_educacion_individual": "2025",
     "tekopora_bono_salud_individual": "2025",
     "tekopora_elegible": "2024",

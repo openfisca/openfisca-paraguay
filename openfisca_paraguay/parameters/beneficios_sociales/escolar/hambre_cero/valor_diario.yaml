@@ -1,5 +1,7 @@
 description: Valor monetario equivalente diario por estudiante del Programa Hambre Cero
 values:
+  2022-01-01:
+    value: 0
   2025-01-01:
     value: 15000
 metadata:
@@ -7,5 +9,17 @@ metadata:
   label_en: Zero Hunger Daily Value
   unit: currency
   reference:
+    2022-01-01:
+      title: Ley N° 7264/2024 - Que crea el Fondo Nacional de Alimentación Escolar "Hambre Cero en las Escuelas" (Gaceta Oficial N° 66, 05-04-2024)
+      href: https://www.bacn.gov.py/leyes-paraguayas/12338/x
     2025-01-01:
       title: Ley N° 7264/2024 - Que crea el Fondo Nacional de Alimentación Escolar
+  documentation: |
+    0 antes de 2025: el programa Hambre Cero no existía antes de la Ley N° 7264/2024; sus primeras prestaciones
+    (piloto en 90 distritos) comenzaron en agosto de 2024 y la extensión a todos los distritos en febrero de 2025
+    (anuncios oficiales y prensa, no un texto normativo). El anterior Programa de Alimentación Escolar (PAEP,
+    Ley N° 5210/2014) no se modela: no tiene monto por estudiante fijado por ley (precios de adjudicación
+    variables; promedio 13 877 G por ración en 2023 según el MEF).
+    El valor de 15 000 G por día desde 2025 NO tiene fuente: ni la Ley 7264/2024 ni el Decreto N° 1584/2024
+    (no leídos) se verificaron; la única referencia pública es un costo de ~18 000 G por plato declarado por el
+    MDS (prensa, 2026). Valor a revisar.
