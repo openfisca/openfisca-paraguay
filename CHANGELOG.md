@@ -1,5 +1,15 @@
 # Changelog
 
+### Unreleased
+
+* Tax and benefit system evolution (no version bump: maintainer's decision).
+* Periods concerned: 2020-07-02 onwards.
+* Areas concerned: `parameters/beneficios_sociales/adultos_mayores/pension_alimentaria`, `variables/beneficios/pension_adultos_mayores.py`.
+* Details:
+  - `edad_minima`: 65 years from 2020-07-02 (Ley N° 6381/2020, new art. 1 and art. 9 of Ley 3728/2009; Gaceta Oficial N° 10, 15-01-2020).
+  - New `monto_fraccion_salario_minimo` (25 %, from 2020-07-02: Ley 6381/2020, Decreto 3816/2020 art. 13; 2024-10-28: Ley 7322/2024 art. 3); replaces `monto` (724 762 from 2025-01-01, unsourced). `paam_monto` = 25 % of the monthly legal minimum wage in force.
+  - `paam_monto` removed from `KNOWN_GAPS`; other gaps documented precisely.
+
 ### 0.5.4
 
 * Technical improvement.

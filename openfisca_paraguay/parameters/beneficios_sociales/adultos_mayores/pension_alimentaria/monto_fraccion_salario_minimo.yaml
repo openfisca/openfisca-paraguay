@@ -1,0 +1,24 @@
+description: Fracción del salario mínimo legal mensual que fija el piso de la pensión alimentaria para adultos mayores
+values:
+  2020-07-02:
+    value: 0.25
+  2024-10-28:
+    value: 0.25
+metadata:
+  short_label: Pensión Adultos Mayores (fracción del SML)
+  label_en: Senior Citizens Food Pension (share of the minimum wage)
+  unit: /1
+  reference:
+    2020-07-02:
+      - title: Ley N° 6381/2020, art. 2 (nuevo art. 1 de la Ley N° 3728/2009, "pensión mensual no menor a la cuarta parte del salario mínimo vigente") (Gaceta Oficial N° 10, 15-01-2020, p. 3)
+        href: https://www.bacn.gov.py/leyes-paraguayas/9312/ley-n-6381-modifica-y-amplia-la-ley-n-372809-que-establece-el-derecho-a-la-pension-alimentaria-para-las-personas-adultas-mayores-en-situacion-de-pobreza
+      - title: Decreto N° 3816/2020, art. 13 (monto igual a la cuarta parte del salario mínimo para actividades diversas no especificadas) (Gaceta Oficial N° 138, 21-07-2020, p. 12)
+    2024-10-28:
+      title: Ley N° 7322/2024, art. 3 (monto no inferior al 25 % del salario mínimo legal, reajustado automáticamente) (Gaceta Oficial N° 215, 28-10-2024)
+      href: https://www.bacn.gov.py/leyes-paraguayas/12625/ley-n-73222024-que-establece-la-pension-universal-para-las-personas-adultas-mayores-y-dispone-beneficios-de-acceso-e-inclusion
+  documentation: |
+    Piso legal, no monto pagado: la variable `paam_monto` aplica esta fracción al salario mínimo legal mensual en vigor
+    (`laboral.salario_minimo.mensual`). Reemplaza el antiguo parámetro `monto` (724 762 desde 2025-01-01, es decir 25 %
+    del salario mínimo de 2025-07-01, sin texto que lo fechara así). El art. 13 del Decreto 3816/2020 prevé que las
+    modificaciones del salario mínimo se introduzcan "al siguiente Ejercicio Fiscal"; ese rezago no se modela
+    (la práctica administrativa tampoco está en un texto leído). Datación de 2020-07-02: ver `edad_minima`.

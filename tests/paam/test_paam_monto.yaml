@@ -1,0 +1,31 @@
+- name: PAM 2022 — 25 % du SML en vigueur (2 550 307 depuis 2022-07-01 → 637 576,75)
+  period: 2022-08
+  input:
+    edad: 70
+    tiene_jubilacion: false
+  output:
+    paam_monto: 637576.75
+
+- name: PAM 2022 — avant juillet 2022 le SML est 2 289 324 (Decreto 5561/2021) → 572 331
+  period: 2022-03
+  input:
+    edad: 66
+    tiene_jubilacion: false
+  output:
+    paam_monto: 572331
+
+- name: PAM — moins de 65 ans, rien
+  period: 2023-01
+  input:
+    edad: 64
+    tiene_jubilacion: false
+  output:
+    paam_monto: 0
+
+- name: PAM 2025-07 — 25 % de 2 899 048
+  period: 2025-08
+  input:
+    edad: 80
+    tiene_jubilacion: false
+  output:
+    paam_monto: 724762

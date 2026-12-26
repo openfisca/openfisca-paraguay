@@ -14,9 +14,12 @@ class paam_monto(Variable):
         min_edad = parameters(
             period
         ).beneficios_sociales.adultos_mayores.pension_alimentaria.edad_minima
-        monto = parameters(
+        fraccion = parameters(
             period
-        ).beneficios_sociales.adultos_mayores.pension_alimentaria.monto
+        ).beneficios_sociales.adultos_mayores.pension_alimentaria.monto_fraccion_salario_minimo
+        # Legal floor: one quarter of the monthly legal minimum wage in force
+        # (Ley 6381/2020 art. 1; Decreto 3816/2020 art. 13; Ley 7322/2024 art. 3).
+        monto = fraccion * parameters(period).laboral.salario_minimo.mensual
 
         # Condition: Age >= 65 and No Pension
         tiene_pension = persona("tiene_jubilacion", period)
