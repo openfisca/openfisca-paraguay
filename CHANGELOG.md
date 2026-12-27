@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.8.0
+
+* Tax and benefit system evolution.
+* Periods concerned: 2024-04-01 onwards.
+* Details:
+  - New input variables `asiste_educacion_hambre_cero` (attends early, basic or secondary education in a public or subsidised private school; Decreto 1584/2024 art. 4) and `asistencia_escolar_informada`.
+  - `hambre_cero_valor_mensual`: when attendance is reported, the benefit goes to pupils of those levels and sectors (author's decision Q129 b / Q131 a, 27-12-2026); otherwise the age 5-18 approximation is kept. Attendance proxies enrolment (EPHC ED08, ED09).
+
 ### 0.7.0
 
 * Tax and benefit system evolution.

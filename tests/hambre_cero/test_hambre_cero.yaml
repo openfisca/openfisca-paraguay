@@ -32,3 +32,25 @@
         edad: 19
   output:
     hambre_cero_valor_mensual: [0, 0]
+
+- name: With reported attendance, Hambre Cero follows attendance, not age
+  period: 2024-06
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      alumno_publico:
+        edad: 10
+        asistencia_escolar_informada: true
+        asiste_educacion_hambre_cero: true
+      nino_que_no_asiste:
+        edad: 10
+        asistencia_escolar_informada: true
+        asiste_educacion_hambre_cero: false
+      inicial_4_anos:
+        edad: 4
+        asistencia_escolar_informada: true
+        asiste_educacion_hambre_cero: true
+      sin_informacion:
+        edad: 10
+  output:
+    hambre_cero_valor_mensual: [270000, 0, 270000, 270000]
