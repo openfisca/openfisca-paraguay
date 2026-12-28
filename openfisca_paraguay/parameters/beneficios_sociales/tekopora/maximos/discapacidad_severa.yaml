@@ -7,8 +7,10 @@ metadata:
   unit: /1
   reference:
     2020-01-01:
-      title: "Resolución MDS N° 433/2024, Manual Operativo del Programa Tekoporã, § 1.1.4 (componentes y número máximo de participantes por familia; sin montos)"
-      href: https://biblioteca.mds.gov.py
+      title: "Resolución MDS N° 433/2024, Manual Operativo del Programa Tekoporã, Anexo I, § 1.1.4, p. 5 del PDF (componentes y número máximo de participantes por familia; sin montos)"
+      href: https://biblioteca.mds.gov.py/bitstream/handle/123456789/2177/433-24-SE-ABROGA-LA-RES.-N%c2%b0-563-2016-Y-SE-APRUEBA-EL-MANUAL-OPERATIVO-DEL-PROGRAMA-TEKOPORA.pdf
 documentation: |
   Límites leídos en el Manual Operativo (Res. MDS 433/2024, 18-04-2024, § 1.1.4), aplicados desde 2020 por
   convención (la CEPAL ya da 4 participantes por hogar con los montos de 2020).
+  Verificado sobre el texto (PDF escaneado de la biblioteca del MDS, p. 5, OCR, 28-12-2026, auditoría MOD-14):
+  "Persona con Discapacidad Severa (hasta 2 personas)".
