@@ -1,0 +1,15 @@
+description: Tasa del aporte patronal al Instituto de Previsión Social (Régimen General), sin el aporte adicional
+values:
+  1992-12-31:
+    value: 0.14
+metadata:
+  short_label: Aporte Patronal IPS
+  label_en: IPS Employer Contribution Rate (excluding the additional 2.5 %)
+  unit: /1
+  reference:
+    1992-12-31:
+      title: Ley N° 98/1992, art. 2 (art. 17 b) del Decreto-Ley N° 1860/1950) - aporte patronal 14 %
+      href: https://www.bacn.gov.py/leyes-paraguayas/4394/ley-n-98
+  documentation: |
+    Aporte patronal propiamente dicho al IPS. El costo total del empleador suma el aporte adicional del 2,5 %
+    (`tasa_empleador_adicional`), recaudado por el IPS; la variable `ips_aporte_empleador` aplica la suma.

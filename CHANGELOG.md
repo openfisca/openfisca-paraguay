@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.8.0
+
+* Tax and benefit system evolution. Breaking: removes the parameter `seguridad_social.ips.tasa_empleador_general` (16.5 %).
+* Periods concerned: 1992-12-31 onwards.
+* Details:
+  - The employer IPS contribution is split in two parameters (author's decision Q241 a, 28-12-2026): `seguridad_social.ips.tasa_empleador` 14 % from 1992-12-31 (Ley N° 98/1992, art. 2) and `seguridad_social.ips.tasa_empleador_adicional` 2.5 % from 2020-01-01 (same references and dating as the former 16.5 %: MSPyBS 1 %, paludismo 0.5 %, SNPP 1 %; Ley N° 7446/2024).
+  - `ips_aporte_empleador` sums the two: unchanged from 2020 (16.5 %); 14 % from 1992-12-31 to 2019 (before, the parameter was undefined).
+  - Downstream: the Paraguay lab showed `tasa_empleador_general` in its IPS section; it must show the two new parameters.
+
 ### 0.7.0
 
 * Tax and benefit system evolution.
