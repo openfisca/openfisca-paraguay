@@ -1,5 +1,12 @@
 # Changelog
 
+### 0.8.3
+
+* Tests and documentation only (no value or formula changes).
+* Details (audit MOD-14, issue #2):
+  - Batch D: the 2020-01-01 start date of the VAT rates is confirmed by Decreto N° 3107/2019, art. 4 (unofficial relay; Gazette issue not identified); documentation of `impuestos.iva.tasa_general` and `tasa_reducida` updated.
+  - Batch E (typical cases): `tests/cas_types/test_cas_types_guia.yaml`, 5 hand-computed cases drawn from the Paraguay guide: minimum-wage worker (IPS, month; IRP, year 2026 with the July uprating), self-employed worker in the top IRP bracket, Tekoporã families (cap of 4 children; severe disability). VAT has no formula (`iva_consumo_estimado` is an input), so no VAT case.
+
 ### 0.8.2
 
 * Metadata change (references and documentation only; no value or formula changes).
