@@ -1,5 +1,12 @@
 # Changelog
 
+### 0.8.2
+
+* Metadata change (references and documentation only; no value or formula changes).
+* Details (audit MOD-14, issue #2, batch C: parameters not yet checked by the Paraguay guide):
+  - Checked against the primary text in the guide's corpus: Tekoporã `maximos.*` (5; Res. MDS N° 433/2024, Anexo I, § 1.1.4, now linked to the PDF instead of the library home page), `umbral_pobreza_extrema` (INE 2025, cuadro N° 1), IDU `tasa_residentes` (Ley N° 6380/2019, art. 43), IRP `alquileres_renta_neta_presunta` (art. 59, num. 2 a)).
+  - Not changed, normative text still missing: Tekoporã `montos.tope_familia`, Hambre Cero `valor_diario` and `dias_clase_anuales` (see their documentation).
+
 ### 0.8.1
 
 * Metadata change (references only; no value or formula changes).
