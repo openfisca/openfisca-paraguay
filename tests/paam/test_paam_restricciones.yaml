@@ -1,0 +1,80 @@
+# Audit MOD-14 (issue #2, partie 2) : conditions de la pension des personnes âgées relues sur le texte (BACN).
+# Montant : 25 % du salaire minimum d'août 2025 (Decreto 4122/2025 : 2.899.048) = 724.762.
+
+- name: "Ley 7322/2024 art. 12 a): un asalariado de 70 años (sueldo, cotizante del IPS) no percibe la pensión"
+  period: 2025-08
+  input:
+    edad: 70
+    tiene_jubilacion: false
+    salario_bruto: 1_500_000
+  output:
+    paam_monto: 0
+
+- name: "Ley 7322/2024 art. 3: persona con discapacidad severa, 62 años, sin ingresos: percibe (edad mínima 60)"
+  period: 2025-08
+  absolute_error_margin: 0.5
+  input:
+    edad: 62
+    discapacidad_severa: true
+    tiene_jubilacion: false
+  output:
+    paam_monto: 724_762
+
+- name: "Ley 7322/2024 art. 3: 62 años sin discapacidad severa ni comunidad indígena: no percibe"
+  period: 2025-08
+  input:
+    edad: 62
+    tiene_jubilacion: false
+  output:
+    paam_monto: 0
+
+- name: "Ley 7322/2024 art. 3: comunidad indígena, 56 años: percibe (edad mínima 55)"
+  period: 2025-08
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      p1: {edad: 56, tiene_jubilacion: false}
+    familias:
+      f1:
+        jefes: [p1]
+        familia_indigena: true
+  output:
+    paam_monto: 724_762
+
+- name: "Antes de la Ley 7322 (Ley 6381/2020): discapacidad severa a los 62 años no basta (edad única de 65)"
+  period: 2024-08
+  input:
+    edad: 62
+    discapacidad_severa: true
+    tiene_jubilacion: false
+  output:
+    paam_monto: 0
+
+- name: "Ley 7322/2024 art. 12 b): contribuyente del IRP (independiente, 120 M en 2025) excluido"
+  period: 2025-08
+  input:
+    personas:
+      p1:
+        edad: 70
+        tiene_jubilacion: false
+        ingreso_laboral_independiente:
+          2025-01: 10_000_000
+          2025-02: 10_000_000
+          2025-03: 10_000_000
+          2025-04: 10_000_000
+          2025-05: 10_000_000
+          2025-06: 10_000_000
+          2025-07: 10_000_000
+          2025-08: 10_000_000
+          2025-09: 10_000_000
+          2025-10: 10_000_000
+          2025-11: 10_000_000
+          2025-12: 10_000_000
+    familias:
+      f1:
+        jefes: [p1]
+    hogares:
+      h1:
+        jefes: [p1]
+  output:
+    paam_monto: 0
