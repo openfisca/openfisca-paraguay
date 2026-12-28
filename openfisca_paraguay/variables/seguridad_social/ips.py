@@ -18,10 +18,15 @@ class ips_aporte_empleado(Variable):
 class ips_aporte_empleador(Variable):
     value_type = float
     entity = Persona
-    label = "Aporte del empleador al IPS"
+    label = "Aporte del empleador al IPS (14 % y, desde 2020, el adicional del 2,5 %)"
     definition_period = MONTH
 
-    def formula(persona, period, parameters):
+    def formula_1992_12_31(persona, period, parameters):
         base = persona("salario_imponible_ips", period)
-        tasa = parameters(period).seguridad_social.ips.tasa_empleador_general
-        return base * tasa
+        ips = parameters(period).seguridad_social.ips
+        return base * ips.tasa_empleador
+
+    def formula_2020_01_01(persona, period, parameters):
+        base = persona("salario_imponible_ips", period)
+        ips = parameters(period).seguridad_social.ips
+        return base * (ips.tasa_empleador + ips.tasa_empleador_adicional)

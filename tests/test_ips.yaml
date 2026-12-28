@@ -27,3 +27,10 @@
     salario_bruto: 3_000_000
   output:
     ips_aporte_empleado: 270_000
+
+- name: Aporte patronal IPS 14 % antes de 2020 (adicional del 2,5 % no fechado antes)
+  period: 2019-06
+  input:
+    salario_bruto: 3_000_000
+  output:
+    ips_aporte_empleador: 420_000
