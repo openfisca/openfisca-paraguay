@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.8.1
+
+* Metadata change (references only; no value or formula changes).
+* Details (audit MOD-14, issue #2, first batch):
+  - Minimum wage (`laboral.salario_minimo.mensual`, `.diario`): links to the Gaceta Oficial for every decree from 2016 to 2026 (2024: Resolución MTESS N° 507/2024, copy of the Asociación Rural del Paraguay, the decree's Gazette text not being identified); the 2017-07-01 reference is now Decreto N° 7351/2017, art. 1 (Gaceta Oficial N° 124, 03-07-2017), instead of the MTESS history sheet.
+  - Pension for older persons: links for Decreto N° 3816/2020 (Gaceta) and Ley N° 7322/2024 (BACN).
+  - VAT: Ley N° 2421/2004 linked to the BACN instead of Justia.
+
 ### 0.8.0
 
 * Tax and benefit system evolution. Breaking: removes the parameter `seguridad_social.ips.tasa_empleador_general` (16.5 %).

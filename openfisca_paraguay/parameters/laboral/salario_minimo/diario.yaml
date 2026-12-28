@@ -26,24 +26,34 @@ metadata:
   reference:
     2016-12-01:
       title: Decreto N° 6414/2016, art. 1 (Gaceta Oficial N° 234, 02-12-2016)
+      href: https://www.gacetaoficial.gov.py/index/detalle_publicacion/39202
     2017-07-01:
-      title: Historial de variación del Salario Mínimo (MTESS, Dirección del Trabajo), línea « Julio de 2017 » (decreto no identificado)
+      title: Decreto N° 7351/2017, art. 1 (Gaceta Oficial N° 124, 03-07-2017, p. 64)
+      href: https://www.gacetaoficial.gov.py/index/getDocumento/43707
     2018-07-01:
       title: Decreto N° 9088/2018, art. 1 (Gaceta Oficial N° 119, 27-06-2018)
+      href: https://www.gacetaoficial.gov.py/index/detalle_publicacion/55291
     2019-07-01:
       title: Decreto N° 2046/2019, art. 1 (Gaceta Oficial N° 125, 04-07-2019)
+      href: https://www.gacetaoficial.gov.py/index/detalle_publicacion/59700
     2021-07-01:
       title: Decreto N° 5561/2021, art. 1, rectificado por el Decreto N° 5562/2021 (Gaceta Oficial N° 130, 30-06-2021)
+      href: https://www.gacetaoficial.gov.py/index/detalle_publicacion/69355
     2022-07-01:
       title: Decreto N° 7270/2022, art. 1 (Gaceta Oficial N° 120, 22-06-2022)
+      href: https://www.gacetaoficial.gov.py/index/detalle_publicacion/74897
     2023-07-01:
       title: Decreto N° 9584/2023, arts. 1-2 (Gaceta Oficial N° 124, 30-06-2023)
+      href: https://www.gacetaoficial.gov.py/index/detalle_publicacion/83808
     2024-07-01:
       title: Decreto N° 1909/2024 (texto de la Gaceta no identificado); Resolución MTESS N° 507/2024, art. 1
+      href: https://www.arp.org.py/images/ima2022/Resolucin_MTESS_N_507_Salarios_Mnimos.pdf
     2025-07-01:
-      title: Decreto N° 4122/2025, art. 2
+      title: Decreto N° 4122/2025, art. 2 (Gaceta Oficial N° 144)
+      href: https://www.gacetaoficial.gov.py/index/detalle_publicacion/92800
     2026-07-01:
-      title: Decreto N° 6225/2026, art. 2
+      title: Decreto N° 6225/2026, art. 2 (Gaceta Oficial N° 156, 18-06-2026)
+      href: https://www.gacetaoficial.gov.py/index/detalle_publicacion/96732
   documentation: |
     Sin reajuste en 2020. Valores y textos según el guía « repères » Paraguay (dispositivo salaire_minimum,
-    textos leídos en la Gaceta Oficial salvo 2017, 2024, 2025 y 2026).
+    textos leídos en la Gaceta Oficial salvo 2024 (Resolución MTESS N° 507/2024, copia de la ARP), 2025 y 2026).
