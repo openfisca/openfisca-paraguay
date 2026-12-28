@@ -1,0 +1,119 @@
+# Cas types de l'audit MOD-14 (issue #2, partie 3 « Final Validation »), tirés du guide « repères » Paraguay.
+# Chaque valeur attendue est calculée à la main à partir de textes vérifiés par le guide :
+#   salaire minimum : Decreto N° 4122/2025, art. 2 (G. 2.899.048 dès le 01-07-2025) et Decreto N° 6225/2026, art. 2
+#   (G. 3.044.000 dès le 01-07-2026), Gaceta Oficial ; IPS : Ley N° 98/1992, art. 2 (9 % ; 14 %) et 2,5 % additionnels
+#   (Ley N° 7446/2024 et textes cités par `tasa_empleador_adicional`) ; IRP-RSP : Ley N° 6380/2019, arts. 62 (MNA
+#   80 M), 63 (renta bruta hors aporte obrero), 69 (barème 8/9/10 % : 50 M, 150 M) ; Tekoporã : Res. MDS N° 433/2024,
+#   Anexo I § 1.1.4 (maximums : 4 enfants, 2 handicaps sévères) et montants publiés par le MDS (bono 112.500,
+#   50.000 par participant, 187.500 par handicap sévère : page du programme, guide `tek-mds-2026`, pas un texte
+#   normatif), ligne de pauvreté extrême rurale INE 2025 (376.816).
+
+- name: "Perfil A, mes: trabajador al salario mínimo de agosto 2025 (Decreto 4122/2025): IPS obrero 9 %, patronal 14 % + 2,5 %"
+  period: 2025-08
+  absolute_error_margin: 0.5  # float32
+  input:
+    salario_bruto: 2_899_048
+  output:
+    salario_imponible_ips: 2_899_048
+    ips_aporte_empleado: 260_914.32  # 2.899.048 x 0,09
+    ips_aporte_empleador: 478_342.92  # 2.899.048 x 0,165
+
+- name: "Perfil A, año: salario mínimo todo 2026 (6 x 2.899.048 + 6 x 3.044.000), renta bruta < MNA (art. 62), sin IRP"
+  period: '2026'
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      p1:
+        salario_bruto:
+          2026-01: 2899048
+          2026-02: 2899048
+          2026-03: 2899048
+          2026-04: 2899048
+          2026-05: 2899048
+          2026-06: 2899048
+          2026-07: 3044000
+          2026-08: 3044000
+          2026-09: 3044000
+          2026-10: 3044000
+          2026-11: 3044000
+          2026-12: 3044000
+    familias:
+      f1:
+        jefes: [p1]
+    hogares:
+      h1:
+        jefes: [p1]
+  output:
+    # bruto 35.658.288 ; aporte obrero 9 % 3.209.245,92 ; renta bruta 32.449.042,08 < 80.000.000
+    irp_servicios_ingreso_bruto_anual: 32_449_042.08
+    irp_servicios_base_imponible: 0
+    irp_servicios_monto: 0
+
+- name: "Perfil C: independiente, 200 M al año, gastos 20 M, renta neta 180 M; IRP 4 M + 9 M + 3 M (art. 69)"
+  period: '2025'
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      p1:
+        ingreso_laboral_independiente:
+          2025-01: 16666667
+          2025-02: 16666667
+          2025-03: 16666667
+          2025-04: 16666667
+          2025-05: 16666667
+          2025-06: 16666667
+          2025-07: 16666667
+          2025-08: 16666667
+          2025-09: 16666667
+          2025-10: 16666667
+          2025-11: 16666667
+          2025-12: 16666663
+        irp_servicios_otros_gastos_deducibles:
+          2025: 20_000_000
+    familias:
+      f1:
+        jefes: [p1]
+    hogares:
+      h1:
+        jefes: [p1]
+  output:
+    irp_servicios_ingreso_bruto_anual: 200_000_000  # sin aporte al IPS (no asalariado)
+    irp_servicios_base_imponible: 180_000_000
+    irp_servicios_monto: 16_000_000  # 50 M x 8 % + 100 M x 9 % + 30 M x 10 %
+
+- name: "Perfil B: familia sin ingresos con 5 hijos, Tekoporã cuenta 4 (Res. MDS 433/2024 § 1.1.4): 112.500 + 4 x 50.000"
+  period: 2025-03
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      madre: {salario_bruto: 0, edad: 32}
+      h1: {salario_bruto: 0, edad: 2}
+      h2: {salario_bruto: 0, edad: 5}
+      h3: {salario_bruto: 0, edad: 8}
+      h4: {salario_bruto: 0, edad: 11}
+      h5: {salario_bruto: 0, edad: 14}
+    familias:
+      f1:
+        jefes: [madre]
+        miembros: [h1, h2, h3, h4, h5]
+  output:
+    tekopora_elegible: true
+    tekopora_monto_total: 312_500
+
+- name: "Perfil B2: madre, 2 hijos y una persona con discapacidad severa, ingreso per cápita 100.000 < 376.816 (INE 2025): 112.500 + 2 x 50.000 + 187.500"
+  period: 2025-03
+  absolute_error_margin: 0.5
+  input:
+    personas:
+      madre: {salario_bruto: 400_000, edad: 35}
+      h1: {salario_bruto: 0, edad: 6}
+      h2: {salario_bruto: 0, edad: 9}
+      tio: {salario_bruto: 0, edad: 40, discapacidad_severa: true}
+    familias:
+      f1:
+        jefes: [madre]
+        miembros: [h1, h2, tio]
+  output:
+    ingreso_familiar_per_capita: 100_000
+    tekopora_elegible: true
+    tekopora_monto_total: 400_000
