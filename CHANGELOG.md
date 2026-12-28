@@ -1,5 +1,15 @@
 # Changelog
 
+### 0.8.4
+
+* Tax and benefit system evolution (no API change: two parameters added, none removed).
+* Periods concerned: 2020-07-02 onwards (exclusions), 2024-10-28 onwards (ages).
+* Details (audit MOD-14, issue #2, part 2: formulas read against the primary texts):
+  - `paam_monto`: exclusions of Ley N° 6381/2020 (new art. 3 of Ley N° 3728/2009) and Ley N° 7322/2024 (art. 12) applied: a person with a wage (insured contributor to the IPS), a retirement pension (`tiene_jubilacion`) or liable to the IRP in the year (`irp_servicios_monto` or `irp_capital_monto` > 0) gets nothing. Before, only `tiene_jubilacion` excluded.
+  - `paam_monto`: ages of Ley N° 7322/2024, art. 3: 60 for persons with a certified severe disability, 55 in Indigenous communities (`familia_indigena`); new parameters `edad_minima_discapacidad_severa` and `edad_minima_indigena` (65 from 2020-07-02, Ley N° 6381/2020).
+  - Not modelled (documented): cattle above 30 head, VAT-declared income (Ley 6381), "vulnerabilidad social".
+  - Downstream: Tekoporã counts an older adult as a participant when `paam_monto` is 0, so salaried older adults of poor families now count.
+
 ### 0.8.3
 
 * Tests and documentation only (no value or formula changes).

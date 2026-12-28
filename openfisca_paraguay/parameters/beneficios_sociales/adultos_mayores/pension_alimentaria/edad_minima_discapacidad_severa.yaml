@@ -1,0 +1,18 @@
+description: Edad mínima para las personas con discapacidad severa certificada
+values:
+  2020-07-02:
+    value: 65
+  2024-10-28:
+    value: 60
+metadata:
+  unit: year
+  reference:
+    2020-07-02:
+      title: Ley N° 6381/2020, art. 2 (nuevo art. 1 de la Ley N° 3728/2009, "mayor de sesenta y cinco años", sin edad diferenciada)
+      href: https://www.bacn.gov.py/leyes-paraguayas/9312/ley-n-6381-modifica-y-amplia-la-ley-n-372809-que-establece-el-derecho-a-la-pension-alimentaria-para-las-personas-adultas-mayores-en-situacion-de-pobreza
+    2024-10-28:
+      title: Ley N° 7322/2024, art. 3 (Gaceta Oficial N° 215, 28-10-2024)
+      href: https://www.bacn.gov.py/leyes-paraguayas/12625/ley-n-73222024-que-establece-la-pension-universal-para-las-personas-adultas-mayores-y-dispone-beneficios-de-acceso-e-inclusion
+  documentation: |
+    Ley 7322/2024, art. 3: "podrán acogerse a los beneficios de la presente ley a los sesenta años de edad" (texto BACN leído el 28-12-2026, auditoría MOD-14).
+    Antes, la Ley 6381/2020 fija la misma edad de 65 años para todos (misma datación que `edad_minima`).
