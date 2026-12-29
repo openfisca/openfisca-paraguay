@@ -1,5 +1,10 @@
 # Changelog
 
+### 0.8.7
+
+* Documentation only (no value or formula changes).
+* Details (audit MOD-14, lot B): `impuestos.irp.rentas_servicios.bareme` and `mna` cite Decreto N° 2787/2019, art. 1 no. 4, on the Gaceta Oficial (No. 214, 04-11-2019, p. 38, read 2026-12-29) instead of the unofficial impuestospy.com copy; start date 2020-01-01 confirmed.
+
 ### 0.8.6
 
 * Tax and benefit system evolution (no API change: one parameter and one input variable added, none removed).
