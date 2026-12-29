@@ -1,5 +1,10 @@
 # Changelog
 
+### 0.8.5
+
+* Documentation only (no value or formula changes).
+* Details: `impuestos.irp.rentas_servicios.mna` cites Decreto N° 3184/2019, Anexo, arts. 60 and 64 (Gaceta Oficial N° 253, pp. 403-404): G. 80,000,000 of "ingresos gravados" from personal services. The decree is silent on the worker's pension contributions; the threshold stays tested on the renta bruta of Ley 6380, art. 63 (contributions excluded).
+
 ### 0.8.4
 
 * Tax and benefit system evolution (no API change: two parameters added, none removed).
