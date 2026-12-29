@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.8.6
+
+* Tax and benefit system evolution (no API change: one parameter and one input variable added, none removed).
+* Periods concerned: 2020-01-01 onwards.
+* Details (audit MOD-14, issue #2, reports of the formulas part):
+  - Tekoporã: children and adolescents participate up to 18 years included (Res. MDS 433/2024, Manual Operativo, § 1.1.4 "de 0 a 18 años", § 4.1.5 "adolescentes de 15 a 18 años"); new parameter `beneficios_sociales.tekopora.edad_maxima_nino` (18). `tekopora_participante_nino` and `tekopora_elegible` used `edad < 18` before. `es_menor` is unchanged.
+  - IRP-RGC: new input variable `ingreso_intereses_depositos_exonerados` (Ley 6380/2019, art. 56 num. 12: interest on deposits in banks, finance companies, cooperatives and mutuals), not added to the taxed income. `ingreso_intereses` keeps the taxed interest; data pipelines that put all interest there are unchanged.
+
 ### 0.8.5
 
 * Documentation only (no value or formula changes).
