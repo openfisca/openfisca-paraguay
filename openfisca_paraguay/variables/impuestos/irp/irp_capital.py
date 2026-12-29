@@ -31,7 +31,8 @@ class irp_capital_ingreso_gravado(Variable):
         dividendos_no_idu = persona("ingreso_dividendos_no_idu", period, options=[ADD])
         alquileres = persona("irp_capital_alquileres_renta_neta", period)
         # Interest and dividends not subject to the IDU are taxed on their full amount (art. 59).
-        # Note: some interest is exempt (art. 56); not modelled.
+        # Interest exempt under art. 56 (num. 12: bank, finance company, cooperative and mutual deposits) is input
+        # separately (ingreso_intereses_depositos_exonerados) and not added here.
         intereses = persona("ingreso_intereses", period, options=[ADD])
         return dividendos_no_idu + alquileres + intereses
 

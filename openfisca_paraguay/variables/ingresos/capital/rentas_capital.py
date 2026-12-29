@@ -40,5 +40,22 @@ class gastos_alquileres_documentados(Variable):
 class ingreso_intereses(Variable):
     value_type = float
     entity = Persona
-    label = "Ingresos por intereses o rendimientos financieros"
+    label = "Ingresos por intereses o rendimientos financieros gravados por el IRP-RGC"
     definition_period = MONTH
+    documentation = """
+    Intereses no exonerados por el art. 56 de la Ley 6380/2019. Los intereses de depósitos en bancos, financieras,
+    cooperativas y mutuales (art. 56 num. 12) van en ingreso_intereses_depositos_exonerados.
+    """
+
+
+class ingreso_intereses_depositos_exonerados(Variable):
+    value_type = float
+    entity = Persona
+    label = "Intereses, comisiones o rendimientos de depósitos en entidades bancarias, financieras, cooperativas y mutuales (exonerados)"
+    reference = "Ley N° 6380/2019, art. 56 num. 12 (Gaceta Oficial N° 186, 25-09-2019, p. 27)"
+    definition_period = MONTH
+    documentation = """
+    Art. 56 num. 12: exonerados del IRP "los intereses, comisiones o rendimientos por depósitos o colocaciones de
+    capitales en entidades bancarias y financieras en el país, regidas por la Ley N° 861/1996, así como en Cooperativas
+    y Mutuales que realicen actividades de Ahorro y Crédito". Variable de entrada; no entra en la base del IRP-RGC.
+    """

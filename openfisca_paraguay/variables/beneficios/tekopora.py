@@ -59,7 +59,7 @@ class tekopora_elegible(Variable):
         linea = parameters(period).beneficios_sociales.tekopora.umbral_pobreza_extrema
         miembros = familia.members
         tiene_participante = familia.any(
-            miembros("es_menor", period)
+            miembros("tekopora_participante_nino", period)
             + miembros("embarazada", period)
             + miembros("discapacidad_leve", period)
             + miembros("discapacidad_severa", period)
@@ -70,11 +70,13 @@ class tekopora_elegible(Variable):
 class tekopora_participante_nino(Variable):
     value_type = bool
     entity = Persona
-    label = "Niño/a o adolescente participante de Tekoporã (0-17 años)"
+    label = "Niño/a o adolescente participante de Tekoporã (0-18 años, 18 incluido)"
     definition_period = MONTH
 
     def formula(persona, period, parameters):
-        return persona("es_menor", period)
+        # Manual Operativo (Res. MDS 433/2024), § 1.1.4 and § 4.1.5: "de 0 a 18 años", read as 18 included.
+        edad_maxima = parameters(period).beneficios_sociales.tekopora.edad_maxima_nino
+        return persona("edad", period) <= edad_maxima
 
 
 class tekopora_participante_adulto_mayor(Variable):

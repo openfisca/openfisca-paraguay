@@ -1,0 +1,18 @@
+description: Edad máxima (incluida) de los niños, niñas y adolescentes participantes de Tekoporã
+values:
+  2020-01-01:
+    value: 18
+metadata:
+  short_label: Edad máxima niños Tekoporã
+  label_en: Tekoporã maximum age of participating children (inclusive)
+  unit: year
+  reference:
+    2020-01-01:
+      title: "Resolución MDS N° 433/2024, Manual Operativo del Programa Tekoporã, Anexo I, § 1.1.4 (p. 5 del PDF), § 4.1.5 (p. 6) y corresponsabilidad en educación (p. 12)"
+      href: https://biblioteca.mds.gov.py/bitstream/handle/123456789/2177/433-24-SE-ABROGA-LA-RES.-N%c2%b0-563-2016-Y-SE-APRUEBA-EL-MANUAL-OPERATIVO-DEL-PROGRAMA-TEKOPORA.pdf
+documentation: |
+  Leído sobre el texto (PDF escaneado de la biblioteca del MDS, OCR página por página, 29-12-2026, auditoría MOD-14):
+  § 1.1.4: "Niño/niña y/o adolescente de 0 a 18 años (hasta 4 personas)"; § 4.1.5 (población participante):
+  "niños y niñas de 0 a 14 años y/o adolescentes de 15 a 18 años"; corresponsabilidad en educación: "de 5 a 18 años".
+  Lectura literal: 18 años incluidos (antes el modelo usaba edad < 18). Ningún texto de rango superior (decreto, ley)
+  identificado fija otra borne; aplicada desde 2020 por convención, como los máximos.

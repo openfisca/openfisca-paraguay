@@ -1,0 +1,10 @@
+- name: "IRP-RGC: deposit interest (art. 56 num. 12) is exempt, other interest is taxed"
+  period: 2025
+  absolute_error_margin: 1
+  input:
+    ingreso_intereses:
+      2025-01: 1000000
+    ingreso_intereses_depositos_exonerados:
+      2025-01: 5000000
+  output:
+    irp_capital_ingreso_gravado: 1000000
