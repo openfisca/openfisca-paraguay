@@ -1,5 +1,12 @@
 # Changelog
 
+### 0.8.9
+
+* Minor change. Updated references only. All amounts, dates and formulas are unchanged.
+* Link the July 2024 minimum wage and daily rate to Decreto N° 1909/2024, arts. 1–2, published by the Presidency.
+* Link the Tekoporã participant limits to the MDS library record for Resolución N° 433/2024 and correct the section on ages to § 1.1.5 (p. 6).
+* Cite the historical Tekoporã amounts in Resolución SAS N° 563/2016 and the 25% increase in the 2023 MDS report. Keep the monthly assumption explicit.
+
 ### 0.8.8
 
 * Documentation only (no value or formula changes).
