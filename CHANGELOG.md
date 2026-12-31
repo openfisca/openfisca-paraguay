@@ -1,5 +1,10 @@
 # Changelog
 
+### 0.8.8
+
+* Documentation only (no value or formula changes).
+* Details (audit MOD-14, issue #2, "cite the source in the Python code"): `reference` added to 9 computed variables: `ips_aporte_empleado`, `ips_aporte_empleador` (Ley N° 98/1992 art. 2; Ley N° 7446/2024 arts. 7 and 9), `irp_servicios_ingreso_bruto_anual` (Ley N° 6380/2019 art. 63), `irp_servicios_gastos_deducibles` (arts. 64-68), `irp_servicios_base_imponible` (art. 64), `irp_servicios_monto` (art. 69), `irp_capital_base_imponible` (arts. 57 and 59), `tekopora_monto_total`, `tekopora_participante_nino` (Res. MDS N° 433/2024, Anexo I, § 1.1.4). Articles of Ley 6380 read on the BACN copy kept in the sources repository (2026-12-31). Left without reference: `es_menor`, `ingreso_familiar_per_capita`, `tekopora_elegible`, `tekopora_participante_adulto_mayor` (modelling approximations, no text states them).
+
 ### 0.8.7
 
 * Documentation only (no value or formula changes).
