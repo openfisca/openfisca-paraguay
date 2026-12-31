@@ -9,7 +9,7 @@ class tekopora_monto_total(Variable):
     label = "Monto mensual de transferencia Tekoporã"
     reference = [
         "Resolución MDS N° 433/2024, Manual Operativo del Programa Tekoporã, Anexo I, § 1.1.4 (máximos de participantes)",
-        "https://biblioteca.mds.gov.py/bitstream/handle/123456789/2177/433-24-SE-ABROGA-LA-RES.-N%c2%b0-563-2016-Y-SE-APRUEBA-EL-MANUAL-OPERATIVO-DEL-PROGRAMA-TEKOPORA.pdf",
+        "https://biblioteca.mds.gov.py/handle/123456789/2177",
     ]
     definition_period = MONTH
     documentation = """
@@ -17,7 +17,7 @@ class tekopora_monto_total(Variable):
     adulto mayor sin pensión universal, discapacidad leve) + un monto por persona con discapacidad severa, dentro
     de los máximos de participantes del Manual Operativo (Res. MDS 433/2024) y de un tope por familia; las
     familias indígenas perciben un monto fijo.
-    ADVERTENCIA: montos de prensa / página del MDS, tratados como mensuales (ver los parámetros).
+    ADVERTENCIA: se suponen montos mensuales. Ver las fuentes y los límites de esta hipótesis en los parámetros.
     """
 
     def formula(familia, period, parameters):
@@ -77,12 +77,12 @@ class tekopora_participante_nino(Variable):
     label = "Niño/a o adolescente participante de Tekoporã (0-18 años, 18 incluido)"
     reference = [
         "Resolución MDS N° 433/2024, Anexo I, § 1.1.4 (p. 5): niños/as y adolescentes de 0 a 18 años",
-        "https://biblioteca.mds.gov.py/bitstream/handle/123456789/2177/433-24-SE-ABROGA-LA-RES.-N%c2%b0-563-2016-Y-SE-APRUEBA-EL-MANUAL-OPERATIVO-DEL-PROGRAMA-TEKOPORA.pdf",
+        "https://biblioteca.mds.gov.py/handle/123456789/2177",
     ]
     definition_period = MONTH
 
     def formula(persona, period, parameters):
-        # Manual Operativo (Res. MDS 433/2024), § 1.1.4 and § 4.1.5: "de 0 a 18 años", read as 18 included.
+        # Manual Operativo (Res. MDS 433/2024), § 1.1.4 and § 1.1.5: "de 0 a 18 años", read as 18 included.
         edad_maxima = parameters(period).beneficios_sociales.tekopora.edad_maxima_nino
         return persona("edad", period) <= edad_maxima
 

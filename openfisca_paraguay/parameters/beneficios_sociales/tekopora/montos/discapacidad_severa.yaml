@@ -11,18 +11,22 @@ metadata:
   period: month
   reference:
     2020-01-01:
-      title: "CEPAL, Base de datos de programas de protección social no contributiva, Tekoporã (montos 2020)"
-      href: https://dds.cepal.org/bpsnc/programa?id=27
+      - title: "Res. SAS N° 563/2016, Anexo I, § 1.2.2, p. 8 (PDF p. 11), discapacidad severa de G. 150.000"
+        href: https://biblioteca.mds.gov.py/handle/123456789/169
+      - title: "CEPAL, Base de datos de programas de protección social no contributiva, Tekoporã (montos 2020)"
+        href: https://dds.cepal.org/bpsnc/programa?id=27
     2023-09-01:
-      title: "Página oficial del programa Tekoporã, Ministerio de Desarrollo Social (consultada el 18-12-2026); Prensa: ABC Color, 'Tekoporã Mbarete: Gobierno aumenta el subsidio en un 25%', 30-08-2023"
-      href: https://www.mds.gov.py/index.php/programas/tekopora
+      - title: "MDS, Informe de Gestión Institucional 2023, PDF p. 6, Tekoporã Mbarete (aumento del 25 % por componente y pago mensual gradual)"
+        href: https://mds.gov.py/download/2370/
+      - title: "Página oficial del programa Tekoporã, Ministerio de Desarrollo Social (consultada el 18-12-2026); Prensa: ABC Color, 'Tekoporã Mbarete: Gobierno aumenta el subsidio en un 25%', 30-08-2023"
+        href: https://mds.gov.py/tekopora/
 documentation: |
   Desde 2020-01-01: montos vigentes en 2020 según la CEPAL (última actualización anterior en 2015, +12 %).
   Desde 2023-09-01: +25 % (Tekoporã Mbarete; MEF, Informe de las Finanzas Públicas 2024, p. 23: primera
   actualización desde 2015).
-  ADVERTENCIA: montos de prensa y de la página del MDS, no de un texto normativo (ningún decreto ni resolución que
-  fije los montos fue encontrado; la Res. MDS 433/2024 no da montos). Valores tratados como MENSUALES (decisión del
-  autor, 26-12-2026). La prensa (Hoy, 22-03-2024) indica que los pagos eran cada dos meses antes de Tekoporã
-  Mbarete (2023) y mensuales después: los montos anteriores a 2023-09-01 podrían ser por bimestre (riesgo de un
-  factor 2). Revisar si aparece un texto (Gaceta de 09-2023, anexo de gastos, objeto 846).
+  La Res. SAS 563/2016 dice «en forma bimensual» (PDF p. 10) y «pagos bimestrales» (PDF p. 57).
+  El cuadro (PDF p. 11) no especifica el período de los importes. Se mantienen como MENSUALES por decisión
+  del autor (26-12-2026). Si fueran por bimestre, habría un riesgo de factor 2.
+  El pago mensual se implementó gradualmente. A fines de 2023 abarcaba nueve departamentos y Asunción.
+  La Res. MDS 433/2024 abrogó la Res. SAS 563/2016. Queda por identificar la norma que fija los nuevos montos.
   Fecha de 2023-09-01 convencional (aumento del 25 % anunciado el 30-08-2023; la prensa también cita julio).
