@@ -1,6 +1,6 @@
 # Changelog
 
-### 0.8.9
+### 0.8.9 - [#35](https://github.com/openfisca/openfisca-paraguay/pull/35)
 
 * Minor change. Updated references only. All amounts, dates and formulas are unchanged.
 * Link the July 2024 minimum wage and daily rate to Decreto N° 1909/2024, arts. 1–2, published by the Presidency.
