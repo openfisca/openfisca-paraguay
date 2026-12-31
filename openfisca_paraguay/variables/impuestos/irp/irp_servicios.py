@@ -9,7 +9,7 @@ class irp_servicios_ingreso_bruto_anual(Variable):
     label = "Renta bruta anual IRP-RSP (ingresos brutos menos aportes del trabajador al IPS)"
     reference = [
         "Ley N° 6380/2019, art. 63 (renta bruta; se excluyen los aportes del trabajador)",
-        'https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional',
+        "https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional",
     ]
     definition_period = YEAR
 
@@ -29,7 +29,7 @@ class irp_servicios_gastos_deducibles(Variable):
     label = "Gastos deducibles para IRP-RSP"
     reference = [
         "Ley N° 6380/2019, arts. 64-68 (renta neta, egresos deducibles y no deducibles)",
-        'https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional',
+        "https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional",
     ]
     definition_period = YEAR
 
@@ -52,7 +52,7 @@ class irp_servicios_base_imponible(Variable):
     label = "Renta Neta Imponible IRP-RSP"
     reference = [
         "Ley N° 6380/2019, art. 64 (renta neta)",
-        'https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional',
+        "https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional",
     ]
     definition_period = YEAR
 
@@ -78,7 +78,7 @@ class irp_servicios_monto(Variable):
     label = "Monto del Impuesto a la Renta Personal - Servicios"
     reference = [
         "Ley N° 6380/2019, art. 69 (tasas progresivas)",
-        'https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional',
+        "https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional",
     ]
     definition_period = YEAR
 

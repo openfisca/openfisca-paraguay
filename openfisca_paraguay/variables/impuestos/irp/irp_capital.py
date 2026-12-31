@@ -43,7 +43,7 @@ class irp_capital_base_imponible(Variable):
     label = "Base imponible del IRP-RGC"
     reference = [
         "Ley N° 6380/2019, arts. 57 y 59 (renta neta de las rentas y ganancias del capital)",
-        'https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional',
+        "https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional",
     ]
     definition_period = YEAR
 

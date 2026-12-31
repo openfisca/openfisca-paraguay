@@ -9,7 +9,7 @@ class tekopora_monto_total(Variable):
     label = "Monto mensual de transferencia Tekoporã"
     reference = [
         "Resolución MDS N° 433/2024, Manual Operativo del Programa Tekoporã, Anexo I, § 1.1.4 (máximos de participantes)",
-        'https://biblioteca.mds.gov.py/bitstream/handle/123456789/2177/433-24-SE-ABROGA-LA-RES.-N%c2%b0-563-2016-Y-SE-APRUEBA-EL-MANUAL-OPERATIVO-DEL-PROGRAMA-TEKOPORA.pdf',
+        "https://biblioteca.mds.gov.py/bitstream/handle/123456789/2177/433-24-SE-ABROGA-LA-RES.-N%c2%b0-563-2016-Y-SE-APRUEBA-EL-MANUAL-OPERATIVO-DEL-PROGRAMA-TEKOPORA.pdf",
     ]
     definition_period = MONTH
     documentation = """
@@ -77,7 +77,7 @@ class tekopora_participante_nino(Variable):
     label = "Niño/a o adolescente participante de Tekoporã (0-18 años, 18 incluido)"
     reference = [
         "Resolución MDS N° 433/2024, Anexo I, § 1.1.4 (p. 5): niños/as y adolescentes de 0 a 18 años",
-        'https://biblioteca.mds.gov.py/bitstream/handle/123456789/2177/433-24-SE-ABROGA-LA-RES.-N%c2%b0-563-2016-Y-SE-APRUEBA-EL-MANUAL-OPERATIVO-DEL-PROGRAMA-TEKOPORA.pdf',
+        "https://biblioteca.mds.gov.py/bitstream/handle/123456789/2177/433-24-SE-ABROGA-LA-RES.-N%c2%b0-563-2016-Y-SE-APRUEBA-EL-MANUAL-OPERATIVO-DEL-PROGRAMA-TEKOPORA.pdf",
     ]
     definition_period = MONTH
 
